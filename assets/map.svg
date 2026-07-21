@@ -48,9 +48,7 @@
   <text class="m-streetname" x="420.2" y="422.8" transform="rotate(0.6 420.2 427.8)">Yesler Way</text>
   <text class="m-streetname" x="442.4" y="343.9" transform="rotate(58.6 442.4 348.9)">3rd Ave</text>
   <text class="m-streetname" x="347.9" y="377.1" transform="rotate(58.5 347.9 382.1)">2nd Ave</text>
-  <path class="m-route" d="M227.4 416.9 L213.6 426.7 L205.2 521.7 L309.2 522.0 L287.9 568.4 L308.1 616.6 L405.2 616.9 L376.9 598.6 L405.0 522.5 L376.6 427.6 L463.9 408.9 L388.9 202.7 L392.9 407.6"/>
-  <circle class="m-ref" cx="205.0" cy="569.2" r="3.2"/>
-  <text class="m-reflabel" x="212.0" y="572.2">prisms</text>
+  <path class="m-route" d="M227.4 416.9 L376.6 427.6 L405.0 522.5 L405.2 616.9 L376.9 598.6 L405.2 616.9 L356.0 616.7 L308.1 616.6 L287.9 568.4 L309.2 522.0 L405.0 522.5 L376.6 427.6 L463.9 408.9 L388.9 202.7 L392.9 407.6"/>
   <circle class="m-ref" cx="356.0" cy="616.7" r="3.2"/>
   <text class="m-reflabel" x="363.0" y="619.7">Nord Alley</text>
   <circle class="m-ref" cx="533.4" cy="803.3" r="3.2"/>
@@ -59,10 +57,10 @@
   <text class="m-label" text-anchor="start" x="461.8" y="135.3">Sky View (alt finale)</text>
   <path class="m-stop" d="M227.5 408.0 L236.5 417.0 L227.5 426.0 L218.5 417.0 Z"/>
   <text text-anchor="end" x="213.5" y="405.0"><tspan class="m-numeral">I</tspan><tspan class="m-label" dx="7">Pergola</tspan></text>
-  <path class="m-stop" d="M287.9 559.4 L296.9 568.4 L287.9 577.4 L278.9 568.4 Z"/>
-  <text text-anchor="end" x="273.9" y="572.4"><tspan class="m-numeral">II</tspan><tspan class="m-label" dx="7">Occidental Sq</tspan></text>
   <path class="m-stop" d="M376.9 589.6 L385.9 598.6 L376.9 607.6 L367.9 598.6 Z"/>
-  <text text-anchor="start" x="390.9" y="620.6"><tspan class="m-numeral">III</tspan><tspan class="m-label" dx="7">Waterfall Garden</tspan></text>
+  <text text-anchor="start" x="390.9" y="620.6"><tspan class="m-numeral">II</tspan><tspan class="m-label" dx="7">Waterfall Garden</tspan></text>
+  <path class="m-stop" d="M287.9 559.4 L296.9 568.4 L287.9 577.4 L278.9 568.4 Z"/>
+  <text text-anchor="end" x="273.9" y="572.4"><tspan class="m-numeral">III</tspan><tspan class="m-label" dx="7">Occidental Sq</tspan></text>
   <path class="m-stop" d="M463.9 399.9 L472.9 408.9 L463.9 417.9 L454.9 408.9 Z"/>
   <text text-anchor="start" x="477.9" y="400.9"><tspan class="m-numeral">IV</tspan><tspan class="m-label" dx="7">Prefontaine Pl</tspan></text>
   <path class="m-stop" d="M388.9 193.7 L397.9 202.7 L388.9 211.7 L379.9 202.7 Z"/>

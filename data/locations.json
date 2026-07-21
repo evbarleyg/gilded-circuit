@@ -14,7 +14,54 @@
       "shape": "An evening, not a full day: the square in late-afternoon light, the Arctic Club interior, then Smith Tower for golden hour into blue hour.",
       "date": null,
       "printed_times_assume": "sunset near 8:00 PM (mid-August)",
-      "shift_rule": "The tower always gets the last hour of light; slide the earlier stops with the sunset time for the actual date."
+      "shift_rule": "The tower always gets the last hour of light; slide the earlier stops with the sunset time for the actual date.",
+      "best_evenings": "Thursday-Saturday, mid-July through mid-September. Smith Tower's observatory only runs past sunset Wed-Sun; Sky View is closed Tue/Wed in September and Mon-Wed from October; tower buyouts pre-empt public hours on specific dates.",
+      "reorder_reason": "Waterfall Garden Park's reported 5:45 PM gate moved it ahead of the square."
+    },
+    "sun_table": [
+      {
+        "date": "2026-06-15",
+        "sunset": "9:09 PM",
+        "civil_twilight_end": "9:50 PM"
+      },
+      {
+        "date": "2026-07-15",
+        "sunset": "9:03 PM",
+        "civil_twilight_end": "9:41 PM"
+      },
+      {
+        "date": "2026-08-15",
+        "sunset": "8:21 PM",
+        "civil_twilight_end": "8:55 PM"
+      },
+      {
+        "date": "2026-09-15",
+        "sunset": "7:21 PM",
+        "civil_twilight_end": "7:52 PM"
+      },
+      {
+        "date": "2026-10-15",
+        "sunset": "6:21 PM",
+        "civil_twilight_end": "6:52 PM"
+      },
+      {
+        "date": "2026-11-15",
+        "sunset": "4:33 PM (PST)",
+        "civil_twilight_end": "5:06 PM (PST)"
+      }
+    ],
+    "sun_source": "U.S. Naval Observatory API, 47.60N 122.33W",
+    "permits": {
+      "summary": "Because the photographer is hired, Seattle Parks requires a Photography Permit for the park stops (Occidental Square, the pergola triangle, Prefontaine Place): $32 per park per 4-hour block, scheduled 3-14 days ahead through the Event Scheduling Office (SPRevents@seattle.gov, 206-684-4080 opt. 4). Sidewalks and alleys need no permit for a handheld session with no stands, cables, or obstruction; a light stand or tripod on the pavement changes that.",
+      "sources": [
+        "https://www.seattle.gov/parks/reserve/photography-permits",
+        "https://www.seattle.gov/economic-development/key-industries/creative-industries/film/seattle-filming-faq"
+      ]
+    },
+    "checked_on": "2026-07-21",
+    "og_image": {
+      "file": "assets/og-cover.jpg",
+      "derived_from": "assets/smith-tower-deck.jpg (Pamjunipero, CC BY-SA 4.0)"
     }
   },
   "locations": [
@@ -23,7 +70,7 @@
       "name": "Pioneer Square Pergola",
       "category": "street",
       "era_style": "1909 Victorian iron-and-glass pergola",
-      "address": "1st Ave & Yesler Way, Seattle, WA 98104",
+      "address": "100 Yesler Way, Seattle, WA 98104 (Pioneer Square park), pergola at 1st Ave & Yesler Way",
       "cross_streets": "1st Ave & Yesler Way",
       "latitude": 47.6018236,
       "longitude": -122.3339435,
@@ -33,12 +80,12 @@
         "value": "Public, always accessible",
         "note": null
       },
-      "access": "Walk-up",
+      "access": "Walk-up. The triangle is a city park (permit if the photographer is hired); the sidewalk in front is right-of-way (no permit without equipment on the pavement).",
       "contacts": [],
       "photo_policy": {
         "status": "verified",
-        "value": "Public space, no permission needed for handheld",
-        "source": null
+        "value": "Park triangle: same Seattle Parks rule (hired photographer = permit). Surrounding sidewalks: no permit for a handheld session without stands or obstruction.",
+        "source": "https://www.seattle.gov/parks/reserve/photography-permits"
       },
       "frames": [
         "Portrait under the ironwork with the Pioneer Building's Romanesque arches behind",
@@ -46,49 +93,75 @@
       ],
       "best_light": "Late afternoon",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": "Coordinates confirmed; hours are self-evident"
+        "status": "partially_verified",
+        "sources": [
+          "https://www.seattle.gov/parks/parks/pioneer-square",
+          "https://www.seattle.gov/parks/reserve/photography-permits"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "National-landmark 1909 pergola; expect passers-by in frame around dusk."
       },
-      "images": [],
+      "images": [
+        {
+          "file": "assets/pioneer-square-pergola.jpg",
+          "alt": "The iron-and-glass Pioneer Square pergola under the London plane trees",
+          "author": "Joe Mabel",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Seattle_-_Pioneer_Square_Pergola_-_2020-04-24.jpg",
+          "credit_line": "Photo: Joe Mabel, via Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ],
       "in_plan": true
     },
     {
       "id": "glass-prisms",
-      "name": "Sidewalk glass prisms",
+      "name": "Sidewalk glass prisms (tower frontage)",
       "category": "street",
       "era_style": "Amethyst glass sidewalk lights over the underground",
-      "address": "Sidewalks along 1st Ave S and around Pioneer Square",
-      "cross_streets": "1st Ave S near Yesler Way",
-      "latitude": 47.60047,
-      "longitude": -122.33424,
+      "address": "Smith Tower's sidewalk frontage at 2nd Ave & Yesler Way, plus 1st Ave S near Yesler and 117 S Main St",
+      "cross_streets": "2nd Ave & Yesler Way (best-preserved set, restored 2017)",
+      "latitude": 47.601745,
+      "longitude": -122.33195,
       "walk_from_anchor": "1-2 blocks",
       "hours": {
         "status": "verified",
-        "value": "Public, always accessible",
+        "value": "Public sidewalk, always accessible.",
         "note": null
       },
       "access": "Walk-up",
       "contacts": [],
       "photo_policy": {
         "status": "verified",
-        "value": "Public space",
-        "source": null
+        "value": "Public sidewalk: no permit for a handheld session (no equipment on the pavement, no obstruction).",
+        "source": "https://www.seattle.gov/economic-development/key-industries/creative-industries/film/seattle-filming-faq"
       },
       "frames": [
         "Detail frame at dusk, tiles glowing from below",
         "Shoes-and-prisms insert"
       ],
-      "best_light": "Dusk",
+      "best_light": "Daylight, 4-6 PM: the prisms are lit from above by the sky, so at dusk they go dark from street level (the glow-from-below view is on the Underground Tour). Shoot them in the first hour.",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": "Identify the best-preserved panel and pin its coordinates"
+        "status": "partially_verified",
+        "sources": [
+          "https://savingplaces.org/stories/illuminating-the-path-forward-for-seattles-pioneer-square-prisms",
+          "https://allianceforpioneersquare.org/wp/news/newsletter/2017-2/june-2017/"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "The 2nd & Yesler frontage was the target of the 2017 National Trust / Alliance for Pioneer Square restoration; pre-scout the exact panels - many district panels are patched."
       },
-      "images": [],
-      "coordinate_note": "Coordinates approximate: mid-block on 1st Ave S between S Washington and S Main; confirm the best-preserved panel and re-pin.",
+      "images": [
+        {
+          "file": "assets/glass-prisms.jpg",
+          "alt": "Amethyst glass prism lights set into a Pioneer Square sidewalk, seen from above",
+          "author": "Adam Moss from Tonawanda, New York, United States",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Seattle_(34997548565).jpg",
+          "credit_line": "Photo: Adam Moss from Tonawanda, New York, United States, via Wikimedia Commons (CC BY-SA 2.0)"
+        }
+      ],
+      "coordinate_note": "Pin is Smith Tower's own frontage at 2nd Ave & Yesler - the finest surviving set. Secondary sets: 1st Ave S sidewalks near 1st & Yesler (over the Underground Tour areaways) and the areaway at 117 S Main St.",
       "in_plan": true
     },
     {
@@ -102,16 +175,16 @@
       "longitude": -122.333147,
       "walk_from_anchor": "2 blocks",
       "hours": {
-        "status": "verified",
-        "value": "Public, always accessible",
+        "status": "reported",
+        "value": "City park; posted hours not stated on its seattle.gov page (downtown parks typically 6 AM-10 PM). Effectively open through dusk.",
         "note": null
       },
-      "access": "Walk-up",
+      "access": "Walk-up. Because the photographer is hired, Seattle Parks requires a Photography Permit for this park (see meta.permits).",
       "contacts": [],
       "photo_policy": {
         "status": "verified",
-        "value": "Public space",
-        "source": null
+        "value": "Seattle Parks: a permit is generally not required for personal photos, but a Photography Permit IS required if you are a hired photographer or plan to hire one - $32 per 4-hour block per park, scheduled 3-14 days ahead through the Event Scheduling Office.",
+        "source": "https://www.seattle.gov/parks/reserve/photography-permits"
       },
       "frames": [
         "String lights at dusk under the plane trees",
@@ -119,12 +192,25 @@
       ],
       "best_light": "Late afternoon into dusk",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": "Geocode; confirm string lights are up in season"
+        "status": "partially_verified",
+        "sources": [
+          "https://www.seattle.gov/parks/parks/occidental-square",
+          "https://www.seattle.gov/parks/reserve/photography-permits"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "Permit rule verified; whether the permanent tree-canopy festoon lights are currently lit at dusk could not be confirmed from any official 2025-26 source - scout at dusk. Game/event nights at Lumen Field and T-Mobile Park (two blocks south) fill the square and every garage."
       },
-      "images": [],
+      "images": [
+        {
+          "file": "assets/occidental-square-dusk.jpg",
+          "alt": "Occidental Square's brick promenade at dusk, the globe streetlamps glowing under the plane trees",
+          "author": "Qfamily",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source_url": "https://www.flickr.com/photos/98545783@N00/189785107",
+          "credit_line": "Photo: Qfamily, via Flickr (CC BY 2.0)"
+        }
+      ],
       "in_plan": true
     },
     {
@@ -132,22 +218,22 @@
       "name": "Nord Alley",
       "category": "street",
       "era_style": "Brick alley with art installations and café lights",
-      "address": "Off S Main St, between Occidental Ave S and 2nd Ave S",
+      "address": "Nord Alley - off S Main St, running south between Occidental Ave S and 2nd Ave S to S King St",
       "cross_streets": "S Main St, half a block east of Occidental Ave S",
       "latitude": 47.600048,
       "longitude": -122.332249,
       "walk_from_anchor": "2 blocks",
       "hours": {
         "status": "verified",
-        "value": "Public, always accessible",
+        "value": "Public right-of-way (city alley), open 24/7; SDOT festival-street designation with occasional event programming.",
         "note": null
       },
       "access": "Walk-up",
       "contacts": [],
       "photo_policy": {
         "status": "verified",
-        "value": "Public space",
-        "source": null
+        "value": "City right-of-way: no permit for a handheld session unless equipment (stands, dolly, cables) goes on the pavement, pedestrians are interrupted, or the images are commercial.",
+        "source": "https://www.seattle.gov/economic-development/key-industries/creative-industries/film/seattle-filming-faq"
       },
       "frames": [
         "Brick canyon, fire escapes, café lights overhead",
@@ -155,10 +241,13 @@
       ],
       "best_light": "Late afternoon; dusk if the lights are on",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": "Geocode; confirm exact alley placement and current installations"
+        "status": "partially_verified",
+        "sources": [
+          "https://www.seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/alleys/canton-nord-pioneer-improvements",
+          "https://olsonkundig.com/projects/pioneer-square-alley-corridor-project/"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "Permanent overhead cable lighting is documented (alley corridor project); current rotating murals/art panels are unverified for July 2026."
       },
       "images": [],
       "coordinate_note": "Pin is the alley's north entrance on S Main St; the alley runs south to S King St.",
@@ -175,15 +264,15 @@
       "longitude": -122.331973,
       "walk_from_anchor": "2 blocks",
       "hours": {
-        "status": "to_verify",
-        "value": "Gated pocket park with daytime hours",
-        "note": "Confirm current open hours; gates close in the evening"
+        "status": "reported",
+        "value": "Reported gate hours 8:00 AM-5:45 PM in summer, 8:00 AM-3:45 PM in winter (secondary sources; no official website exists). Gated and locked outside those hours; hours posted on a sign at the gate.",
+        "note": "Photograph the gate sign on a scouting walk before locking the run sheet. In October or later it likely closes before a 3:30-4:00 PM start - cut it."
       },
-      "access": "Walk-up during open hours",
+      "access": "Walk-up while the gate is open; privately owned (Annie E. Casey Foundation), so staff could ask a shoot to stop - keep it handheld and low-key. No inquiry contact is published.",
       "contacts": [],
       "photo_policy": {
         "status": "to_verify",
-        "value": "Privately maintained public park; confirm any rules on professional shoots",
+        "value": "No posted photography rules found anywhere; assume a discreet handheld portrait is fine and stop if asked.",
         "source": null
       },
       "frames": [
@@ -192,12 +281,25 @@
       ],
       "best_light": "Midday to afternoon; shaded and even",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": "Geocode; confirm address and hours"
+        "status": "unverified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Waterfall_Garden_Park",
+          "https://www.tripadvisor.com/Attraction_Review-g60878-d561311-Reviews-Waterfall_Garden_Park-Seattle_Washington.html"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "Everything here is secondary-sourced; the closing time drives its early slot in the sequence."
       },
-      "images": [],
+      "images": [
+        {
+          "file": "assets/waterfall-garden-park.jpg",
+          "alt": "The 22-foot cascade of Waterfall Garden Park tumbling over granite behind a Japanese maple",
+          "author": "Foleary70",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:UPS.Waterfall.Park.Seattle.jpg",
+          "credit_line": "Photo: Foleary70, via Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ],
       "in_plan": true
     },
     {
@@ -212,15 +314,15 @@
       "walk_from_anchor": "across the street",
       "hours": {
         "status": "verified",
-        "value": "Public, always accessible",
-        "note": null
+        "value": "Open city plaza (Seattle Parks), no gates.",
+        "note": "Whether the 1925 fountain is running or lit on a given evening is not posted - confirm on site."
       },
       "access": "Walk-up",
       "contacts": [],
       "photo_policy": {
         "status": "verified",
-        "value": "Public space",
-        "source": null
+        "value": "Seattle Parks rules apply (hired photographer = $32 permit).",
+        "source": "https://www.seattle.gov/parks/reserve/photography-permits"
       },
       "frames": [
         "Establishing shot of the tower: fountain steps in the foreground, Smith Tower behind",
@@ -228,41 +330,60 @@
       ],
       "best_light": "Late afternoon; the west facade lights up",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": "Geocode; confirm the fountain is running"
+        "status": "partially_verified",
+        "sources": [
+          "https://www.seattle.gov/parks/parks/prefontaine-place",
+          "https://www.seattle.gov/parks/about-us/projects/city-hall-park-and-vicinity"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "A Phase 1 Prefontaine Place redesign package went to the Pioneer Square Preservation Board in Dec 2025 - check for construction fencing on the plaza before the date; the big City Hall Park build is scheduled 2031-32."
       },
-      "images": [],
+      "images": [
+        {
+          "file": "assets/prefontaine-place-tower.jpg",
+          "alt": "Smith Tower rising over the trees of Prefontaine Place, looking west along Yesler Way",
+          "author": "Joe Mabel",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Smith_Tower_seen_looking_west_on_Yesler_Way_01.jpg",
+          "credit_line": "Photo: Joe Mabel, via Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ],
       "in_plan": true
     },
     {
       "id": "arctic-club",
       "name": "Arctic Club Hotel",
       "category": "interior",
-      "era_style": "1916 Beaux-Arts club, now a hotel",
+      "era_style": "1916 Beaux-Arts club, now an independent hotel (The Oxford Collection)",
       "address": "700 3rd Ave, Seattle, WA 98104",
       "cross_streets": "3rd Ave & Cherry St",
       "latitude": 47.6037287,
       "longitude": -122.3318145,
       "walk_from_anchor": "2 blocks",
       "hours": {
-        "status": "to_verify",
-        "value": "Hotel lobby open 24 hours; Dome Room by arrangement",
-        "note": "Confirm Dome Room availability against booked events"
+        "status": "verified",
+        "value": "Hotel front desk 24/7. Polar Bar 3-11 PM daily (kitchen to 10 PM), off the 2nd-floor lobby up the stairs from the 3rd Ave entrance; happy hour 3-5 PM Mon-Fri.",
+        "note": "The Northern Lights Dome Room is a bookable event venue (up to 400), not a walk-in room."
       },
-      "access": "Coordinate through hotel events; booking a room for the day earns a green room for wardrobe changes",
+      "access": "The lobby and Polar Bar are open through the evening; the Dome Room only by arrangement with events (inquiry form or 206.776.9090). No photo policy is published for the lobby, bar, or Dome Room - ask directly. It is no longer a DoubleTree/Hilton; the hotel reopened under The Oxford Collection in 2023.",
       "contacts": [
         {
-          "label": "Hotel events",
-          "phone": null,
-          "status": "to_verify",
-          "source": null
+          "label": "Hotel main line (front desk / events)",
+          "phone": "206.776.9090",
+          "status": "verified",
+          "source": "https://www.oxfordcollection.com/hotels/arctic-club-hotel"
+        },
+        {
+          "label": "Event venues + inquiry form",
+          "url": "https://www.oxfordcollection.com/hotels/arctic-club-hotel/downtown-seattle-event-venues",
+          "status": "verified",
+          "source": "https://www.oxfordcollection.com/hotels/arctic-club-hotel/downtown-seattle-event-venues"
         }
       ],
       "photo_policy": {
         "status": "to_verify",
-        "value": "Confirm with hotel events; the Dome Room is a rentable event space",
+        "value": "No portrait-photography policy published for the lobby, Polar Bar, or Dome Room; a private hotel can allow or refuse at will - ask sales/front desk.",
         "source": null
       },
       "frames": [
@@ -273,12 +394,26 @@
       ],
       "best_light": "Interior; midday is fine",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": null
+        "status": "partially_verified",
+        "sources": [
+          "https://www.oxfordcollection.com/hotels/arctic-club-hotel",
+          "https://www.oxfordcollection.com/hotels/arctic-club-hotel/downtown-seattle-event-venues",
+          "https://www.oxfordcollection.com/hotels/arctic-club-hotel/downtown-seattle-restaurants"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "Now 'The Arctic Club Hotel by The Oxford Collection' (independent) since 2023; the DoubleTree listing is closed. Whether non-guests may shoot portraits in the lobby/bar and whether the Dome Room can be viewed or briefly rented must be asked by phone."
       },
-      "images": [],
+      "images": [
+        {
+          "file": "assets/arctic-club-walrus.jpg",
+          "alt": "A terra-cotta walrus head with tusks on the Arctic Building's cornice",
+          "author": "Joe Mabel",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Seattle_-_Arctic_Building_-_walrus_05.jpg",
+          "credit_line": "Photo: Joe Mabel, via Wikimedia Commons (CC BY-SA 3.0)"
+        }
+      ],
       "in_plan": true
     },
     {
@@ -293,22 +428,40 @@
       "longitude": -122.331762,
       "walk_from_anchor": "base camp",
       "hours": {
-        "status": "reported",
-        "value": "Observatory: Mon-Tue 12-7 PM; Wed-Thu, Sun 12-10 PM; Fri-Sat 12-11 PM",
-        "note": "Confirm on smithtower.com; hours shift seasonally"
+        "status": "verified",
+        "value": "Observatory posted hours: Mon-Tue 12-7 PM; Wed-Thu 12-10 PM; Fri-Sat 12-11 PM; Sun 12-10 PM. Last ticketed entry runs earlier: Aug 2026 last slot 5:30 PM Mon-Tue, 8:30 PM Wed-Sun; Sep last slot 8:00 PM Wed/Thu/Sun, 9:00 PM Fri/Sat; Oct 7:00 PM Wed/Thu/Sun, 8:00 PM Fri/Sat.",
+        "note": "For a sunset session pick Wed-Sun (Thu-Sat best); Mon-Tue closes ~7 PM. Private buyouts wipe out public slots on some dates - check the booking calendar for the day."
       },
-      "access": "Coordinate an engagement session through the events team; expect a booked window and a staff escort rather than general admission",
+      "access": "Personal photos are welcome throughout the visitor experience (FAQ). A posed session is a product they sell: 'Proposals & Photoshoots' - private access to areas around the building, sunset views, planning help; photoshoots start at $350/hour (official), booked through Sales. General admission is ticketed; last entry one hour before the observatory closes.",
       "contacts": [
         {
-          "label": "Events",
+          "label": "Sales (photoshoots, private access)",
+          "email": "sales@smithtower.com",
+          "status": "verified",
+          "source": "https://www.smithtower.com/contact-location/"
+        },
+        {
+          "label": "Event management",
           "phone": "206.624.0795",
-          "status": "reported",
-          "source": "smithtower.com FAQ"
+          "status": "verified",
+          "source": "https://www.smithtower.com/faq/"
+        },
+        {
+          "label": "Main line",
+          "phone": "206.624.0414",
+          "status": "verified",
+          "source": "https://www.smithtower.com/contact-location/"
+        },
+        {
+          "label": "Wedding / event inquiry form",
+          "url": "https://www.smithtower.com/wedding-rfp/",
+          "status": "verified",
+          "source": "https://www.smithtower.com/wedding-rfp/"
         }
       ],
       "photo_policy": {
-        "status": "reported",
-        "value": "Personal photos welcome throughout the visitor experience; engagement photo sessions coordinated in advance with the events team",
+        "status": "verified",
+        "value": "'Guests are welcome to take personal photos throughout the visitor experience, including the observatory and skyline viewing areas.' The FAQ lists engagement photos among the events the observatory is well suited for. Posed/pro sessions are the paid photoshoot product via Sales.",
         "source": "https://www.smithtower.com/faq/"
       },
       "frames": [
@@ -319,13 +472,56 @@
       ],
       "best_light": "Golden hour into blue hour on the west face - the reason the whole evening is timed to sunset",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": "Confirm session process, escort, any fee, and lobby access outside observatory hours"
+        "status": "partially_verified",
+        "sources": [
+          "https://www.smithtower.com/faq/",
+          "https://www.smithtower.com/weddings-proposal/",
+          "https://www.smithtower.com/contact-location/",
+          "https://fareharbor.com/embeds/book/smithtower/items/527558/"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "Hours confirmed but last ticketed entry steps down monthly and buyouts pre-empt public slots; the Observatory Bar is first-come, first-served and requires an observatory ticket; ground-floor lobby entry without a ticket is only secondary-sourced (elevator cabs and the 35th floor are ticketed)."
       },
-      "images": [],
-      "in_plan": true
+      "images": [
+        {
+          "file": "assets/smith-tower-deck.jpg",
+          "alt": "Sunset from Smith Tower's open-air deck: Mount Rainier in alpenglow, the King Street clock tower below",
+          "author": "Pamjunipero",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Seattle_sunset.jpg",
+          "credit_line": "Photo: Pamjunipero, via Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "file": "assets/smith-tower-lobby-doors.jpg",
+          "alt": "The brass Otis elevator doors and carved surrounds in Smith Tower's lobby, glowing gold",
+          "author": "Joe Mabel",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Smith_Tower_interior_-_lobby_01.jpg",
+          "credit_line": "Photo: Joe Mabel, via Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "file": "assets/smith-tower-crown.jpg",
+          "alt": "Smith Tower's illuminated pyramid crown glowing gold against the night sky",
+          "author": "Diego Delso, delso.photo",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Torre_Smith,_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_11.jpg",
+          "credit_line": "Photo: Diego Delso, delso.photo, via Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "file": "assets/smith-tower-chinese-room.jpg",
+          "alt": "The carved and painted teak ceiling of Smith Tower's 35th-floor Chinese Room",
+          "author": "alusch",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source_url": "https://www.flickr.com/photos/185077236@N04/49975272211",
+          "credit_line": "Photo: alusch, via Flickr (CC BY-SA 2.0)"
+        }
+      ],
+      "in_plan": true,
+      "fee_notes": "Official: 'Photoshoots start at $350/hour'; proposals from $600; general admission 'from $18+' (exact GA prices only inside the booking widget). Cashless venue. Butler Garage parking promo code 'smithtower'."
     },
     {
       "id": "sky-view-observatory",
@@ -338,23 +534,30 @@
       "longitude": -122.3310111,
       "walk_from_anchor": "3 blocks uphill",
       "hours": {
-        "status": "reported",
-        "value": "Daily 11 AM-10 PM",
-        "note": "Confirm on the observatory site"
+        "status": "verified",
+        "value": "2026: Jun-Aug daily 11 AM-10 PM; Sep 11 AM-9 PM, closed Tue and Wed; Oct-Feb 11 AM-8 PM, closed Mon, Tue, Wed. Last entry one hour before closing; Columbia Center's doors lock one hour before observatory closing; bar/cafe stops service 30 min before closing.",
+        "note": "Posted 2026 closures: closed all day Sat Sep 12 and Sun Sep 13; Fri Sep 11 closes 7 PM. Hours can change for private events."
       },
-      "access": "Ticketed; confirm professional-photo policy before bringing a photographer",
+      "access": "Timed 30-minute entry window; standard general admission $27 (includes a cafe voucher), cashless. Personal photography with handheld devices is encouraged and personal tripods are explicitly allowed; professional shoots go through the marketing department.",
       "contacts": [
         {
           "label": "Guest services",
-          "phone": null,
-          "status": "to_verify",
-          "source": null
+          "phone": "206.386.5564",
+          "email": "guestservices@skyviewobservatory.com",
+          "status": "verified",
+          "source": "https://skyviewobservatory.com/contact"
+        },
+        {
+          "label": "Marketing (pro photo/video)",
+          "email": "marketing@skyviewobservatory.com",
+          "status": "verified",
+          "source": "https://skyviewobservatory.com/faq"
         }
       ],
       "photo_policy": {
-        "status": "to_verify",
-        "value": "Personal photography common; professional sessions may need approval",
-        "source": null
+        "status": "verified",
+        "value": "'We encourage all guests to take as many personal photos or videos with handheld devices as they'd like.' 'Personal use of tripods and selfie sticks are permitted at Sky View Observatory... For professional photo and video shoots, you must contact our Marketing Department.'",
+        "source": "https://skyviewobservatory.com/faq"
       },
       "frames": [
         "Silhouettes against the glass at blue hour",
@@ -362,14 +565,38 @@
       ],
       "best_light": "Blue hour into night",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": "Alternate to the Observatory Bar for the final stop"
+        "status": "verified",
+        "sources": [
+          "https://skyviewobservatory.com/location",
+          "https://skyviewobservatory.com/faq",
+          "https://skyviewobservatory.com/tickets"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "Strongest blue-hour finish in summer; September Tue/Wed and Oct-Feb Mon/Tue/Wed closures constrain the date alongside Smith Tower's Wed-Sun rule."
       },
-      "images": [],
+      "images": [
+        {
+          "file": "assets/sky-view-dusk.jpg",
+          "alt": "Downtown Seattle and Elliott Bay at dusk from Columbia Center, city lights coming on",
+          "author": "Diego Delso, delso.photo",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vista_de_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_07-08_HDR.jpg",
+          "credit_line": "Photo: Diego Delso, delso.photo, via Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "file": "assets/sky-view-fog.jpg",
+          "alt": "Looking down from Columbia Center's height onto Smith Tower's pyramid crown with morning fog over Elliott Bay",
+          "author": "Seattle Municipal Archives",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source_url": "https://www.flickr.com/photos/24256351@N04/51848145116",
+          "credit_line": "Photo: Seattle Municipal Archives, via Flickr (CC BY 2.0)"
+        }
+      ],
       "in_plan": true,
-      "role": "alternate finale"
+      "role": "alternate finale",
+      "fee_notes": "Standard $27; Sip & Sights $37; Elite $47 (official tickets page)."
     },
     {
       "id": "overlook-walk",
@@ -401,8 +628,8 @@
       "verification": {
         "status": "to_verify",
         "sources": [],
-        "checked_on": null,
-        "notes": "Optional; only if the sequence has slack"
+        "checked_on": "2026-07-21",
+        "notes": "Public waterfront park; the sunset fallback only if the tower booking falls through."
       },
       "images": [],
       "coordinate_note": "Coordinates approximate: the overlook lands near the foot of Union St above Pier 62.",
@@ -445,8 +672,8 @@
       "verification": {
         "status": "to_verify",
         "sources": [],
-        "checked_on": null,
-        "notes": "Weekday-only constraint drives the shoot calendar"
+        "checked_on": "2026-07-21",
+        "notes": "Not re-verified for this plan - held in reserve (weekday-only office lobby out of the district)."
       },
       "images": [],
       "in_plan": false,
@@ -463,17 +690,17 @@
       "longitude": -122.3349559,
       "walk_from_anchor": "3 blocks",
       "hours": {
-        "status": "reported",
-        "value": "Mon-Sat 9 AM-5 PM; closed Sunday",
-        "note": "Confirm with building"
+        "status": "to_verify",
+        "value": "No published lobby hours; a working office tower - assume weekday business hours only, locked evenings and weekends.",
+        "note": "Property manager (Perform Properties): Keri Dunkelberger, KDunkelberger@performproperties.com - request a specific weekday 4-5 PM window."
       },
       "access": "Public lobby during business hours; quick and quiet",
       "contacts": [
         {
-          "label": "Building management",
-          "phone": null,
-          "status": "to_verify",
-          "source": null
+          "label": "Property manager (Perform Properties)",
+          "email": "KDunkelberger@performproperties.com",
+          "status": "verified",
+          "source": "https://exchangebuildingseattle.com/"
         }
       ],
       "photo_policy": {
@@ -487,14 +714,17 @@
       ],
       "best_light": "Interior; weekday midday",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": null
+        "status": "partially_verified",
+        "sources": [
+          "https://exchangebuildingseattle.com/",
+          "https://en.wikipedia.org/wiki/Exchange_Building_(Seattle)"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "Management is approachable (hosts pop-up art shows) but permission must be requested in advance."
       },
       "images": [],
       "in_plan": false,
-      "held_because": "Public lobby keeps roughly 9-5 weekday hours. Only workable as a 3:30-sharp opener on a weekday; held unless the start firms up early."
+      "held_because": "A working office lobby with no published hours or photo policy - assume locked evenings and weekends. Only workable as a pre-arranged 4-5 PM weekday window; not this walk."
     },
     {
       "id": "king-street-station",
@@ -507,16 +737,16 @@
       "longitude": -122.3299086,
       "walk_from_anchor": "4 blocks south",
       "hours": {
-        "status": "to_verify",
-        "value": "Amtrak waiting room hours; open early morning through late evening",
-        "note": "Confirm current station hours"
+        "status": "verified",
+        "value": "Waiting room open until 11 PM daily (opening 5 or 6 AM depending on the source).",
+        "note": "Weekdays the hall is packed 3:15-6:30 PM: Sounder departures every ~20 min plus Empire Builder 4:55 PM and Cascades 5:40/6:00 PM boardings; calm windows ~6:45-7:30 PM and after 8:15 PM. Weekends have no Sounder crush."
       },
       "access": "Public and free; the no-permission gilded set; go early before platform crowds",
       "contacts": [],
       "photo_policy": {
-        "status": "to_verify",
-        "value": "Casual photography generally permitted in the public waiting room; confirm rules for professional sessions",
-        "source": null
+        "status": "verified",
+        "value": "Amtrak: casual photography with handheld devices is permitted in public-access areas of stations; platforms are for ticketed passengers; anything staged or commercial needs prior Amtrak authorization (station manager / Real Estate Dept).",
+        "source": "https://www.amtrak.com/photography-video-recording-policy"
       },
       "frames": [
         "Long axis of the waiting room: white coffered plaster, medallions, bronze chandeliers",
@@ -525,14 +755,18 @@
       ],
       "best_light": "Late morning; soft interior daylight",
       "verification": {
-        "status": "to_verify",
-        "sources": [],
-        "checked_on": null,
-        "notes": null
+        "status": "verified",
+        "sources": [
+          "https://www.greatamericanstations.com/stations/seattle-wa-sea/",
+          "https://www.amtrak.com/photography-video-recording-policy",
+          "https://www.soundtransit.org/ride-with-us/routes-schedules/s-line"
+        ],
+        "checked_on": "2026-07-21",
+        "notes": "City of Seattle owns the building; larger productions go through the Seattle Office of Film + Music (filmoffice@seattle.gov, 206-233-3948)."
       },
       "images": [],
       "in_plan": false,
-      "held_because": "A 3:30-4:00 start lands the waiting room on the evening commute. It is a morning frame; come back for it another day."
+      "held_because": "The waiting room is open until 11 PM, but a 3:30-4:00 start lands the shoot in the weekday commute crush (3:15-6:30 PM). It reads best as a calm morning or a weekend afternoon frame - another day."
     },
     {
       "id": "union-station",
@@ -570,8 +804,8 @@
       "verification": {
         "status": "to_verify",
         "sources": [],
-        "checked_on": null,
-        "notes": "Optional; drop if access is not straightforward"
+        "checked_on": "2026-07-21",
+        "notes": "Not re-verified for this plan - Great Hall is a rentable event space (Sound Transit)."
       },
       "images": [],
       "in_plan": false,
@@ -622,38 +856,38 @@
       "when": "3:30-4:00 · arrive",
       "title": "The pergola and Pioneer Place",
       "location_ids": [
-        "pioneer-square-pergola",
-        "glass-prisms"
+        "pioneer-square-pergola"
       ],
-      "note": "Meet at the iron pergola: totem, Romanesque arches, the neighborhood's establishing frame. The prism sidewalks of 1st Ave S run south from here."
+      "note": "Meet under the iron pergola: totem, Romanesque arches, the neighborhood's establishing frame. Then east along Yesler past the tower and south on 2nd Ave S."
     },
     {
       "numeral": "II",
-      "when": "~4:20",
+      "when": "~4:15",
+      "title": "Waterfall Garden Park",
+      "location_ids": [
+        "waterfall-garden-park"
+      ],
+      "note": "First interior-feeling stop because its gate reportedly locks at 5:45 PM in summer (3:45 in winter): the soft green frame, in and out on time."
+    },
+    {
+      "numeral": "III",
+      "when": "~4:50",
       "title": "Occidental Square and Nord Alley",
       "location_ids": [
         "occidental-square",
         "nord-alley"
       ],
-      "note": "Brick and London plane trees, then the alley canyon east of the square. Loose and walking; long afternoon shadows."
-    },
-    {
-      "numeral": "III",
-      "when": "~5:00",
-      "title": "Waterfall Garden Park",
-      "location_ids": [
-        "waterfall-garden-park"
-      ],
-      "note": "The soft green frame. Gated, with an early-evening close: this stop sets the front half of the clock."
+      "note": "Brick under plane trees, then the alley canyon a half-block east. Long shadows now; come back through here for the canopy lights on the way to the finale."
     },
     {
       "numeral": "IV",
       "when": "~5:40",
       "title": "Prefontaine Place",
       "location_ids": [
-        "prefontaine-place"
+        "prefontaine-place",
+        "glass-prisms"
       ],
-      "note": "Cross to the fountain steps and turn around: Smith Tower rising directly behind. The establishing shot of the tower itself, west face already warming."
+      "note": "The fountain steps with Smith Tower rising behind - the establishing shot of the tower - and, on the tower's own sidewalk half a block west, the best surviving amethyst prism glass in the district, still lit by the sky."
     },
     {
       "numeral": "V",
@@ -687,19 +921,19 @@
       },
       {
         "numeral": "II",
-        "location": "occidental-square",
-        "label": "Occidental Sq",
-        "dx": -14,
-        "dy": 4,
-        "anchor": "end"
-      },
-      {
-        "numeral": "III",
         "location": "waterfall-garden-park",
         "label": "Waterfall Garden",
         "dx": 14,
         "dy": 22,
         "anchor": "start"
+      },
+      {
+        "numeral": "III",
+        "location": "occidental-square",
+        "label": "Occidental Sq",
+        "dx": -14,
+        "dy": 4,
+        "anchor": "end"
       },
       {
         "numeral": "IV",
@@ -737,10 +971,6 @@
     ],
     "reference": [
       {
-        "location": "glass-prisms",
-        "label": "prisms"
-      },
-      {
         "location": "nord-alley",
         "label": "Nord Alley"
       },
@@ -755,24 +985,12 @@
         -122.333944
       ],
       [
-        47.601737,
-        -122.334126
+        47.601729,
+        -122.331977
       ],
       [
-        47.600892,
-        -122.334237
-      ],
-      [
-        47.60089,
-        -122.332866
-      ],
-      [
-        47.600477,
-        -122.333147
-      ],
-      [
-        47.600049,
-        -122.33288
+        47.600885,
+        -122.331602
       ],
       [
         47.600046,
@@ -781,6 +999,26 @@
       [
         47.600209,
         -122.331973
+      ],
+      [
+        47.600046,
+        -122.3316
+      ],
+      [
+        47.600048,
+        -122.332249
+      ],
+      [
+        47.600049,
+        -122.33288
+      ],
+      [
+        47.600477,
+        -122.333147
+      ],
+      [
+        47.60089,
+        -122.332866
       ],
       [
         47.600885,
