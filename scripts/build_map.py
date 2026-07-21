@@ -162,7 +162,9 @@ def stops_layer():
     for ref in m.get("reference", []):
         x, y = loc_point(ref["location"])
         out.append(f'<circle class="m-ref" cx="{x}" cy="{y}" r="3.2"/>')
-        out.append(f'<text class="m-reflabel" x="{x + 7:.1f}" y="{y + 3:.1f}">{esc(ref["label"])}</text>')
+        anchor = ref.get("anchor", "start")
+        out.append(f'<text class="m-reflabel" text-anchor="{anchor}" x="{x + ref.get("dx", 7):.1f}" '
+                   f'y="{y + ref.get("dy", 3):.1f}">{esc(ref["label"])}</text>')
     for alt in m.get("alternates", []):
         x, y = loc_point(alt["location"])
         out.append(f'<path class="m-alt" d="{diamond(x, y, 9)}"/>')
@@ -235,7 +237,7 @@ STANDALONE_STYLE = """
   .m-north path,.m-scale path{fill:none;stroke:#c8a45c;stroke-width:1.2}
   .m-north text,.m-scale text{font:500 11px 'Josefin Sans','Gill Sans',sans-serif;letter-spacing:.2em;fill:#c8a45c}
   .m-water{font:italic 14px 'EB Garamond',Georgia,serif;fill:#93a196;opacity:.8}
-  .m-attr{font:400 9px 'Josefin Sans','Gill Sans',sans-serif;letter-spacing:.08em;fill:#93a196;opacity:.7}
+  .m-attr{font:400 11px 'Josefin Sans','Gill Sans',sans-serif;letter-spacing:.06em;fill:#93a196;opacity:.9}
 """
 
 
@@ -252,8 +254,9 @@ def inject(html_path):
     text = p.read_text()
     if "<!-- MAP:BEGIN -->" not in text:
         return False
+    svg = svg_markup()
     new = re.sub(r"<!-- MAP:BEGIN -->.*?<!-- MAP:END -->",
-                 "<!-- MAP:BEGIN -->\n" + svg_markup() + "\n<!-- MAP:END -->",
+                 lambda m: "<!-- MAP:BEGIN -->\n" + svg + "\n<!-- MAP:END -->",
                  text, flags=re.S)
     p.write_text(new)
     return True

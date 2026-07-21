@@ -6,15 +6,25 @@
 <title>The Gilded Circuit — Pioneer Square Engagement Session</title>
 <meta name="description" content="Engagement shoot scouting guide: an evening circuit through Pioneer Square, anchored on Smith Tower — locations, sequence by light, and booking notes.">
 <meta property="og:title" content="The Gilded Circuit — Pioneer Square Engagement Session">
-<meta property="og:description" content="An evening walking circuit for an engagement shoot: the brick square in late light, an art deco interior, then Smith Tower at golden hour.">
+<meta property="og:description" content="An evening walking circuit for an engagement shoot: the brick square in late light, a 1916 Beaux-Arts club interior on the way, then Smith Tower at golden hour.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/og-cover.jpg">
+<meta property="og:url" content="https://evbarleyg.github.io/gilded-circuit/">
+<meta property="og:image" content="https://evbarleyg.github.io/gilded-circuit/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sunset from Smith Tower's open-air deck, Mount Rainier on the horizon">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230a0e0c%27/%3E%3Cpath d=%27M16 5 L27 16 L16 27 L5 16 Z%27 fill=%27%23c8a45c%27/%3E%3C/svg%3E">
 <meta name="theme-color" content="#0a0e0c">
 <meta name="robots" content="noindex, nofollow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+  /* self-hosted type: no third-party requests */
+  @font-face { font-family:'Bodoni Moda'; font-style:italic; font-weight:500; font-display:swap; src:url(assets/fonts/bodoni-moda-italic-var.woff2) format('woff2'); }
+  @font-face { font-family:'Bodoni Moda'; font-style:normal; font-weight:400 700; font-display:swap; src:url(assets/fonts/bodoni-moda-normal-var.woff2) format('woff2'); }
+  @font-face { font-family:'EB Garamond'; font-style:italic; font-weight:400; font-display:swap; src:url(assets/fonts/eb-garamond-italic.woff2) format('woff2'); }
+  @font-face { font-family:'EB Garamond'; font-style:normal; font-weight:400 700; font-display:swap; src:url(assets/fonts/eb-garamond-normal-var.woff2) format('woff2'); }
+  @font-face { font-family:'Josefin Sans'; font-style:normal; font-weight:400 700; font-display:swap; src:url(assets/fonts/josefin-sans-normal-var.woff2) format('woff2'); }
+
   :root{
     --onyx:#0a0e0c;
     --emerald:#0f3d33;
@@ -98,6 +108,7 @@
   }
   .hero h1 em{font-style:italic;color:var(--gold-pale)}
   .hero .lede{
+    text-wrap:balance;
     max-width:660px;
     margin:0 auto;
     font-size:22px;
@@ -125,6 +136,7 @@
   .stats div + div{border-left:1px solid var(--rule)}
   .stats b{
     display:block;
+    text-transform:none;
     font-family:var(--display);
     font-size:32px;
     letter-spacing:0;
@@ -140,6 +152,7 @@
   .fan{display:block;margin:0 auto;width:120px;height:44px}
   .divider{padding:70px 0 26px;text-align:center}
   .divider .eyebrow{margin-top:14px}
+  .divider h2,.card h3,.stats b,.numeral,.legend .num,.m-numeral{font-optical-sizing:none}
   .divider h2{
     font-family:var(--display);
     font-weight:500;
@@ -301,9 +314,10 @@
     font-size:12px;
     letter-spacing:.22em;
     text-transform:uppercase;
-    border-bottom:1px solid var(--rule);
-    padding-bottom:3px;
-    text-decoration:none;
+    text-decoration:underline;
+    text-decoration-color:var(--rule);
+    text-underline-offset:5px;
+    text-decoration-thickness:1px;
   }
   /* map colours (SVG classes) */
   .m-bg{fill:var(--onyx)}
@@ -324,12 +338,12 @@
   .m-north path,.m-scale path{fill:none;stroke:var(--brass);stroke-width:1.2}
   .m-north text,.m-scale text{font-family:var(--util);font-weight:500;font-size:11px;letter-spacing:.2em;fill:var(--brass)}
   .m-water{font-family:var(--serif);font-style:italic;font-size:14px;fill:var(--sage);opacity:.8}
-  .m-attr{font-family:var(--util);font-size:9px;letter-spacing:.08em;fill:var(--sage);opacity:.7}
+  .m-attr{font-family:var(--util);font-size:11px;letter-spacing:.06em;fill:var(--sage);opacity:.9}
 
   /* ---------- Cards ---------- */
   .grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(340px, 1fr));
+    grid-template-columns:repeat(auto-fit, minmax(min(340px, 100%), 1fr));
     gap:22px;
     margin-top:32px;
     text-align:left;
@@ -416,9 +430,9 @@
   }
   .plates.feature{grid-template-columns:1fr 1fr 1.5fr}
   .plates .stack{display:flex;flex-direction:column;gap:14px}
-  .plates .stack .plate img{aspect-ratio:2 / 1}
+  .plates .stack .plate img{aspect-ratio:11 / 5}
   .plate.crown img{object-position:50% 12%}
-  .plates.duo{grid-template-columns:2fr 3fr;align-items:start}
+  .plates.duo{grid-template-columns:4fr 9fr;align-items:start}
   figure.plate{margin:0}
   .plate img{
     display:block;
@@ -490,7 +504,7 @@
   /* ---------- Street list ---------- */
   .street{
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns:repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap:8px 40px;
     margin-top:32px;
     text-align:left;
@@ -499,7 +513,7 @@
     padding:20px 0;
     border-top:1px solid var(--rule-faint);
   }
-  .street h4{
+  .street h3{
     font-family:var(--serif);
     font-weight:600;
     font-size:22px;
@@ -514,7 +528,8 @@
   }
   .street p{margin:0;color:var(--sage);font-size:18px}
   .street .row .plate{margin-top:14px}
-  .row.aside h4 em{color:var(--sage);font-weight:400;font-size:18px}
+  .row.aside{grid-column:1 / -1;max-width:820px}
+  .row.aside h3 em{color:var(--sage);font-weight:400;font-size:18px}
 
   /* ---------- Checklist ---------- */
   .checklist{
@@ -577,8 +592,8 @@
   }
   footer .lacquer{color:var(--lacquer)}
   footer nav{margin-bottom:18px}
-  footer nav a{display:inline-block;margin:6px 10px;text-decoration:none;border-bottom:1px solid var(--rule-faint);padding-bottom:2px}
-  footer .fine{margin-top:14px;letter-spacing:.12em;text-transform:none;font-family:var(--serif);font-size:15px;font-style:italic}
+  footer nav a{display:inline-block;margin:2px 8px;padding:11px 2px 9px;text-decoration:none;border-bottom:1px solid var(--rule-faint)}
+  footer .fine{margin-top:14px;letter-spacing:.01em;text-transform:none;font-family:var(--serif);font-size:15px;font-style:italic}
 
   @media (max-width:820px){
     .maplayout{grid-template-columns:1fr}
@@ -589,6 +604,11 @@
   }
   @media (max-width:560px){
     body{font-size:18px}
+    .suntable td:first-child{white-space:nowrap}
+    .m-streetname,.m-attr,.m-water{display:none}
+    .m-numeral{font-size:34px}
+    .m-label{font-size:20px;letter-spacing:.06em}
+    .m-reflabel{font-size:20px}
     .stats b{font-size:28px}
     .sequence li{grid-template-columns:52px 1fr;gap:16px}
     .numeral{font-size:32px}
@@ -602,7 +622,11 @@
     html{scroll-behavior:auto}
   }
   @media print{
-    body{background:#fff;color:#111;font-size:12pt}
+    :root{--onyx:#fff;--emerald:#fff;--emerald-deep:#fff;--brass:#8a7a52;--gold-pale:#111;--ivory:#111;--sage:#444;--lacquer:#999;--rule:#999;--rule-faint:#bbb}
+    body{background:#fff;color:#111;font-size:12pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .m-street,.m-arterial,.m-ped{opacity:1;stroke:#888}
+    .m-route{stroke:#111}
+    .plate img{background:#fff}
     .hero{min-height:auto;border-bottom:1px solid #999}
     .hero::before,.hero::after{display:none}
     a{color:#111}
@@ -664,7 +688,7 @@
         <div>
           <div class="when">~4:50</div>
           <h3>Occidental Square and Nord Alley</h3>
-          <p>Brick under London plane trees, then the alley canyon half a block east: fire escapes, café lights, editorial depth. Loose and walking. The shadows are long by now, and you'll pass back through after dark for the canopy lights.</p>
+          <p>Brick under London plane trees, then the alley canyon half a block east: fire escapes, café lights, real depth for full-length frames. Loose and walking. The shadows are long by now, and you may pass back through at blue hour for the canopy lights, if the scouting walk finds them lit.</p>
         </div>
       </li>
       <li>
@@ -672,7 +696,7 @@
         <div>
           <div class="when">~5:40</div>
           <h3>Prefontaine Place</h3>
-          <p>Cross to the fountain steps and turn around: Smith Tower straight behind you, west face already warming, the whole building in one vertical frame ten minutes before you're inside it. Half a block west, the tower's own sidewalk holds the best surviving amethyst prism glass in the district; catch it now, while the sky still lights it.</p>
+          <p>Cross to the fountain steps and turn around: Smith Tower straight behind you, its Yesler side warm in the low sun and its face toward you in shade, the whole building in one vertical frame an hour before you're inside it. Half a block west, the tower's own sidewalk holds the best surviving amethyst prism glass in the district; catch it now, while the sky still lights it.</p>
         </div>
       </li>
       <li>
@@ -695,15 +719,15 @@
 
     <div class="note" id="timing">
       <h3>Picking the date and the clock</h3>
-      <p>Everything is timed backwards from sunset: the tower gets the last hour of light and the earlier stops slide to fit. The clock times above assume sunset near <em>8:00&nbsp;pm</em>, a mid-August evening. With a 3:30 or 4 o'clock start you want sunset no earlier than about <em>7:15</em>, which means mid-July through mid-September. Later than that, trim the square or start earlier.</p>
+      <p>Everything is timed backwards from sunset: the tower gets the last hour of light and the earlier stops slide to fit. The clock times above assume sunset near <em>8:00&nbsp;pm</em>, a late-August evening. With a 3:30 or 4 o'clock start you want sunset no earlier than about <em>7:15</em>, which means mid-June through mid-September (June has the light, with grayer odds). Later than that, trim the square or start earlier.</p>
       <p><b>Best evenings: Thursday through Saturday.</b> Smith Tower's observatory only runs past sunset Wednesday through Sunday; on Mondays and Tuesdays the last ticketed entry is 5:30 and the deck goes dark around 7. Sky View, the alternate finale, is closed Tuesday and Wednesday in September and Monday through Wednesday from October. Then check the tower's public booking calendar for your date, because a private buyout can quietly delete a whole evening.</p>
       <div class="tablewrap">
       <table class="suntable">
         <caption>Sunset and end of civil twilight, Seattle, mid-month 2026 (US Naval Observatory). Golden hour is the last hour before sunset; blue hour the half-hour after.</caption>
         <thead><tr><th scope="col">Date</th><th scope="col">Sunset</th><th scope="col">Civil twilight ends</th><th scope="col">Works with a 4 pm start?</th></tr></thead>
         <tbody>
-          <tr><td>Jun 15</td><td>9:09 pm</td><td>9:50 pm</td><td>Yes — long ground game, late finish</td></tr>
-          <tr><td>Jul 15</td><td>9:03 pm</td><td>9:41 pm</td><td>Yes — the ideal shape</td></tr>
+          <tr><td>Jun 15</td><td>9:09 pm</td><td>9:50 pm</td><td>Yes — long, late evening; grayer skies</td></tr>
+          <tr><td>Jul 15</td><td>9:03 pm</td><td>9:41 pm</td><td>Yes — long, late evening</td></tr>
           <tr><td>Aug 15</td><td>8:21 pm</td><td>8:55 pm</td><td>Yes — the ideal shape</td></tr>
           <tr><td>Sep 15</td><td>7:21 pm</td><td>7:52 pm</td><td>Yes — brisk; start 3:30 sharp</td></tr>
           <tr><td>Oct 15</td><td>6:21 pm</td><td>6:52 pm</td><td>Only with an earlier start; cut the garden</td></tr>
@@ -760,15 +784,15 @@
   <text class="m-streetname" x="347.9" y="377.1" transform="rotate(58.5 347.9 382.1)">2nd Ave</text>
   <path class="m-route" d="M227.4 416.9 L376.6 427.6 L405.0 522.5 L405.2 616.9 L376.9 598.6 L405.2 616.9 L356.0 616.7 L308.1 616.6 L287.9 568.4 L309.2 522.0 L405.0 522.5 L376.6 427.6 L463.9 408.9 L388.9 202.7 L392.9 407.6"/>
   <circle class="m-ref" cx="356.0" cy="616.7" r="3.2"/>
-  <text class="m-reflabel" x="363.0" y="619.7">Nord Alley</text>
+  <text class="m-reflabel" text-anchor="end" x="348.0" y="632.7">Nord Alley</text>
   <circle class="m-ref" cx="533.4" cy="803.3" r="3.2"/>
-  <text class="m-reflabel" x="540.4" y="806.3">King St Sta.</text>
+  <text class="m-reflabel" text-anchor="start" x="540.4" y="806.3">King St Sta.</text>
   <path class="m-alt" d="M449.8 122.30000000000001 L458.8 131.3 L449.8 140.3 L440.8 131.3 Z"/>
   <text class="m-label" text-anchor="start" x="461.8" y="135.3">Sky View (alt finale)</text>
   <path class="m-stop" d="M227.5 408.0 L236.5 417.0 L227.5 426.0 L218.5 417.0 Z"/>
   <text text-anchor="end" x="213.5" y="405.0"><tspan class="m-numeral">I</tspan><tspan class="m-label" dx="7">Pergola</tspan></text>
   <path class="m-stop" d="M376.9 589.6 L385.9 598.6 L376.9 607.6 L367.9 598.6 Z"/>
-  <text text-anchor="start" x="390.9" y="620.6"><tspan class="m-numeral">II</tspan><tspan class="m-label" dx="7">Waterfall Garden</tspan></text>
+  <text text-anchor="start" x="390.9" y="590.6"><tspan class="m-numeral">II</tspan><tspan class="m-label" dx="7">Waterfall Garden</tspan></text>
   <path class="m-stop" d="M287.9 559.4 L296.9 568.4 L287.9 577.4 L278.9 568.4 Z"/>
   <text text-anchor="end" x="273.9" y="572.4"><tspan class="m-numeral">III</tspan><tspan class="m-label" dx="7">Occidental Sq</tspan></text>
   <path class="m-stop" d="M463.9 399.9 L472.9 408.9 L463.9 417.9 L454.9 408.9 Z"/>
@@ -776,7 +800,7 @@
   <path class="m-stop" d="M388.9 193.7 L397.9 202.7 L388.9 211.7 L379.9 202.7 Z"/>
   <text text-anchor="start" x="402.9" y="194.7"><tspan class="m-numeral">V</tspan><tspan class="m-label" dx="7">Arctic Club</tspan></text>
   <path class="m-stop" d="M392.9 398.6 L401.9 407.6 L392.9 416.6 L383.9 407.6 Z"/>
-  <text text-anchor="end" x="380.9" y="433.6"><tspan class="m-numeral">VI</tspan><tspan class="m-label" dx="7">Smith Tower</tspan></text>
+  <text text-anchor="end" x="380.9" y="449.6"><tspan class="m-numeral">VI</tspan><tspan class="m-label" dx="7">Smith Tower</tspan></text>
   <g class="m-north"><path d="M742.0 62.0 L742.0 38.0 M737.0 48.0 L742.0 38.0 L747.0 48.0"/><text x="742.0" y="76.0" text-anchor="middle">N</text></g>
   <g class="m-scale"><path d="M34.0 871.0 L188.0 871.0 M34.0 867.0 L34.0 875.0 M188.0 867.0 L188.0 875.0"/><text x="34.0" y="863.0">500 ft</text></g>
   <text class="m-water" x="30.0" y="42.0">&#8598; waterfront overlook, 12 min west of the pergola</text>
@@ -799,7 +823,7 @@
           <li><span class="num">◇</span><span>Sky View Observatory<span class="cross">Alternate finale · 700 4th Ave, 3 blocks uphill</span></span></li>
           <li><span class="num">↖</span><span>Waterfront overlook<span class="cross">Sunset fallback if the tower falls through · 12 min west</span></span></li>
         </ol>
-        <a class="maplink" href="https://www.google.com/maps/dir/?api=1&amp;origin=47.601824,-122.333944&amp;destination=47.601907,-122.331762&amp;travelmode=walking&amp;waypoints=47.600477,-122.333147%7C47.600209,-122.331973%7C47.601895,-122.330826%7C47.603729,-122.331815">Open the walking route in Google Maps ↗</a>
+        <a class="maplink" href="https://www.google.com/maps/dir/?api=1&amp;origin=47.601824,-122.333944&amp;destination=47.601907,-122.331762&amp;travelmode=walking&amp;waypoints=47.600477,-122.333147%7C47.600209,-122.331973%7C47.601895,-122.330826%7C47.603729,-122.331815">Open the walking route in Google Maps&nbsp;↗</a>
         <p>Dashed line is the route in order; solid gold diamonds are the six stops. Streets from OpenStreetMap.</p>
       </div>
     </div>
@@ -821,7 +845,7 @@
         <div class="tag">The anchor · 1914 · Beaux-Arts skyscraper</div>
         <h3>Smith Tower</h3>
         <div class="meta">506 2nd Ave &nbsp;·&nbsp; 2nd &amp; Yesler &nbsp;·&nbsp; <span>the finale, timed to sunset</span></div>
-        <div class="plates feature"><figure class="plate tall crown"><img src="assets/smith-tower-crown.jpg" alt="Smith Tower's illuminated pyramid crown glowing gold against the night sky" width="1094" height="1600" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Torre_Smith,_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_11.jpg">Diego Delso</a>, delso.photo, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure><figure class="plate tall"><img src="assets/smith-tower-lobby-doors.jpg" alt="The brass Otis elevator doors and carved surrounds in Smith Tower's lobby, glowing gold" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Smith_Tower_interior_-_lobby_01.jpg">Joe Mabel</a>, via Wikimedia Commons · <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption></figure><div class="stack"><figure class="plate"><img src="assets/smith-tower-deck.jpg" alt="Sunset from Smith Tower's open-air deck: Mount Rainier in alpenglow, the King Street clock tower below" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Downtown_Seattle_sunset.jpg">Pamjunipero</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure><figure class="plate tall"><img src="assets/smith-tower-chinese-room.jpg" alt="The carved and painted teak ceiling of Smith Tower's 35th-floor Chinese Room" width="683" height="1024" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://www.flickr.com/photos/185077236@N04/49975272211">alusch</a>, via Flickr · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption></figure></div></div>
+        <div class="plates feature"><figure class="plate tall crown"><img src="assets/smith-tower-crown.jpg" alt="Smith Tower's illuminated pyramid crown glowing gold against the night sky" width="1094" height="1600" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Torre_Smith,_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_11.jpg">Diego Delso</a>, delso.photo, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure><figure class="plate tall"><img src="assets/smith-tower-lobby-doors.jpg" alt="The brass Otis elevator doors and carved surrounds in Smith Tower's lobby, glowing gold" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Smith_Tower_interior_-_lobby_01.jpg">Joe Mabel</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption></figure><div class="stack"><figure class="plate"><img src="assets/smith-tower-deck.jpg" alt="Sunset from Smith Tower's open-air deck: Mount Rainier in alpenglow, the King Street clock tower below" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Downtown_Seattle_sunset.jpg">Pamjunipero</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure><figure class="plate tall"><img src="assets/smith-tower-chinese-room.jpg" alt="The carved and painted teak ceiling of Smith Tower's 35th-floor Chinese Room" width="683" height="1024" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://www.flickr.com/photos/185077236@N04/49975272211">alusch</a>, via Flickr · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption></figure></div></div>
         <ul>
           <li>Lobby — Mexican onyx and marble, brass Otis elevator cages, mosaic detail. A tight portrait framed by the cage doors on the way up.</li>
           <li>The Chinese Room — the two of you in the Wishing Chair beneath the carved teak ceiling.</li>
@@ -856,7 +880,7 @@
           <li>Silhouettes against floor-to-ceiling glass at blue hour.</li>
           <li>The counterpoint frame — looking down on Smith Tower's glowing crown.</li>
         </ul>
-        <div class="access"><b>Access</b>Ticketed, timed entry, $27. Open to 10 pm nightly in summer, to 9 pm Thursday through Monday in September, to 8 pm Thursday through Sunday from October, with Columbia Center's doors locking an hour before closing. Personal photos and personal tripods are explicitly allowed; a professional shoot goes through their marketing team. It also carries the whole finale if the tower booking falls through.</div>
+        <div class="access"><b>Access</b>Ticketed, timed entry, $27. Open to 10 pm nightly in summer, to 9 pm Thursday through Monday in September, to 8 pm Thursday through Sunday from October, with Columbia Center's doors locking an hour before closing. Personal photos and personal tripods are explicitly allowed; a professional shoot goes through their marketing team. It's the swap for the Observatory Bar if you'd rather end on the higher view; if the tower booking falls through, golden hour moves to the waterfront overlook (below) and Sky View still takes blue hour.</div>
         <p class="see"><b>See it</b><a href="https://skyviewobservatory.com/about">Sky View's own blue-hour view straight down</a> <span aria-hidden="true">·</span> <a href="https://seattlerefined.com/lifestyle/photos-the-sky-view-observatory-at-columbia-tower">Seattle Refined's gallery from inside</a></p>
       </article>
 
@@ -865,7 +889,7 @@
     <div class="held">
       <h3>Held in reserve — not on this walk</h3>
       <ul>
-        <li><strong>Seattle Tower</strong> The purest deco lobby in the city, gold relief overhead. Also a weekday office lobby that closes at 5, twelve minutes uphill out of the district. Another day.</li>
+        <li><strong>Seattle Tower</strong> Gold-relief deco lobby ceiling, bronze elevator doors. Also a weekday office lobby that likely closes by 5 (unverified), twelve minutes uphill out of the district. Another day.</li>
         <li><strong>Exchange Building</strong> Terrazzo and ornamental plaster three blocks north, inside a working office lobby with no published hours or photo policy. Assume it locks evenings and weekends; it only works as a pre-arranged 4-to-5 weekday window.</li>
         <li><strong>King Street Station</strong> The white coffered waiting room is open until 11 pm, but on weekdays it is packed 3:15 to 6:30 with the Sounder commute and the evening Amtrak boardings, exactly when you'd arrive. Save it for a calm morning or a weekend afternoon.</li>
         <li><strong>Union Station</strong> The barrel-vaulted Great Hall is a rentable event space rather than a walk-in room. Optional even in the all-day version.</li>
@@ -882,51 +906,51 @@
     </svg>
     <div class="eyebrow">The square</div>
     <h2>Brick, iron, and moving water</h2>
-    <p>The front half of the evening, in long warm light from 4 o'clock on. All walk-up. The three park stops want a routine $32 Parks permit once the date is set; that's a footnote under booking, not a hurdle.</p>
+    <p>The front half of the evening, in long warm light from 4 o'clock on. All walk-up. The three park stops share one routine $32 Parks permit once the date is set, covered under booking.</p>
 
     <div class="street">
       <div class="row" id="pergola">
-        <h4>The pergola</h4>
+        <h3>The pergola</h3>
         <div class="where">1st Ave &amp; Yesler Way · stop I</div>
         <p>Victorian iron-and-glass pergola, the Tlingit totem pole, the Pioneer Building's Romanesque arches behind. The neighborhood's establishing frame, and the meeting point.</p>
-        <figure class="plate"><img src="assets/pioneer-square-pergola.jpg" alt="The iron-and-glass Pioneer Square pergola under the London plane trees" width="1600" height="1067" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Seattle_-_Pioneer_Square_Pergola_-_2020-04-24.jpg">Joe Mabel</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
-        <p class="see"><b>See it</b><a href="http://msummerfieldimages.com/pioneer-square-pergola/">Michael Summerfield's rain-slick pergola study</a></p>
+        <figure class="plate"><img src="assets/pioneer-square-pergola.jpg" alt="The iron-and-glass Pioneer Square pergola under the London plane trees" width="1024" height="683" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Seattle_-_Pioneer_Square_Pergola_-_2020-04-24.jpg">Joe Mabel</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
+        <p class="see"><b>See it</b><a href="https://msummerfieldimages.com/pioneer-square-pergola/">Michael Summerfield's rain-slick pergola study</a></p>
       </div>
       <div class="row" id="prisms">
-        <h4>The glass prisms</h4>
+        <h3>The glass prisms</h3>
         <div class="where">Smith Tower's sidewalk, 2nd Ave &amp; Yesler · stop IV</div>
         <p>The best surviving amethyst prism glass in the district is set into the tower's own frontage (restored in 2017), with lesser panels along 1st Ave S and at 117 S Main. The sky lights them from above, so they're a daylight detail: take them with the fountain stop, because by dusk they've gone dark.</p>
-        <figure class="plate"><img src="assets/glass-prisms.jpg" alt="Amethyst glass prism lights set into a Pioneer Square sidewalk, seen from above" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Seattle_(34997548565).jpg">Adam Moss</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
+        <figure class="plate"><img src="assets/glass-prisms.jpg" alt="Amethyst glass prism lights set into a Pioneer Square sidewalk, seen from above" width="1024" height="768" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Seattle_(34997548565).jpg">Adam Moss</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
         <p class="see"><b>See it</b><a href="https://savingplaces.org/stories/illuminating-the-path-forward-for-seattles-pioneer-square-prisms">the National Trust's prisms feature</a></p>
       </div>
       <div class="row" id="occidental">
-        <h4>Occidental Square</h4>
+        <h3>Occidental Square</h3>
         <div class="where">Occidental Ave S, Washington to Jackson · stop III</div>
         <p>Brick plaza under London plane trees, the outdoor answer to the gilded rooms: the couple walking, long shadows on brick. Whether the canopy lights are strung and lit at dusk this year isn't confirmed anywhere official, so look on the scouting walk before promising that frame.</p>
         <figure class="plate"><img src="assets/occidental-square-dusk.jpg" alt="Occidental Square's brick promenade at dusk, the globe streetlamps glowing under the plane trees" width="1024" height="768" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://www.flickr.com/photos/98545783@N00/189785107">Qfamily</a>, via Flickr · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption></figure>
         <p class="see"><b>See it</b><a href="https://tminspired.com/seattle-engagement-photo-locations/">tmInspired's Seattle engagement locations (a couple under the tower)</a></p>
       </div>
       <div class="row" id="nord-alley">
-        <h4>Nord Alley</h4>
+        <h3>Nord Alley</h3>
         <div class="where">Off S Main St, half a block east of the square · stop III</div>
-        <p>A brick canyon behind the square's east side: fire escapes, murals, café lights overhead. Tight, textural, editorial.</p>
+        <p>A brick canyon behind the square's east side: fire escapes, café lights overhead, usually a few art panels on the brick (check on the scouting walk). Tight and textural; good for full-length frames.</p>
         <p class="see"><b>See it</b><a href="https://www.jennabechtholt.com/autumn-engagement-session-pioneer-square/">Jenna Bechtholt's brick-alley session</a></p>
       </div>
       <div class="row" id="waterfall">
-        <h4>Waterfall Garden Park</h4>
+        <h3>Waterfall Garden Park</h3>
         <div class="where">219 2nd Ave S · 2nd &amp; Main · stop II</div>
         <p>A gated pocket park with a 22-foot waterfall, ferns and stone: the one soft, green, private frame in the set. The gate locks around 5:45 in summer, which is why it comes early. Privately owned, so keep it handheld and unobtrusive; if a guard waves you along, you already have the frame.</p>
-        <figure class="plate"><img src="assets/waterfall-garden-park.jpg" alt="The 22-foot cascade of Waterfall Garden Park tumbling over granite behind a Japanese maple" width="1600" height="1060" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:UPS.Waterfall.Park.Seattle.jpg">Foleary70</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
+        <figure class="plate"><img src="assets/waterfall-garden-park.jpg" alt="The 22-foot cascade of Waterfall Garden Park tumbling over granite behind a Japanese maple" width="1024" height="679" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:UPS.Waterfall.Park.Seattle.jpg">Foleary70</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
         <p class="see"><b>See it</b><a href="https://land8.com/waterfall-garden-park-seattle-wa/">Land8's overview of the whole pocket park</a></p>
       </div>
       <div class="row" id="prefontaine">
-        <h4>Prefontaine Place</h4>
+        <h3>Prefontaine Place</h3>
         <div class="where">3rd Ave &amp; Yesler Way · stop IV</div>
-        <p>Fountain steps in the foreground, Smith Tower rising directly behind: the establishing shot of the tower itself, its west face catching the late light. Two things to check that week: that the 1925 fountain is running, and that the planned plaza renovation hasn't parked a fence in the frame.</p>
+        <p>Fountain steps in the foreground, Smith Tower rising directly behind: the establishing shot of the tower itself. The tower is backlit from this side, so expose for the two of you and let the sky go pale. Two things to check that week: that the fountain is running, and that the planned plaza renovation hasn't parked a fence in the frame.</p>
         <figure class="plate tall"><img src="assets/prefontaine-place-tower.jpg" alt="Smith Tower rising over the trees of Prefontaine Place, looking west along Yesler Way" width="1063" height="1600" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Smith_Tower_seen_looking_west_on_Yesler_Way_01.jpg">Joe Mabel</a>, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
       </div>
       <div class="row aside" id="overlook">
-        <h4>The waterfront overlook <em>— fallback, not a stop</em></h4>
+        <h3>The waterfront overlook <em>— fallback, not a stop</em></h3>
         <div class="where">Overlook Walk above Pier 62 · 12 min west of the pergola</div>
         <p>If the tower's private booking doesn't come through, take golden hour here instead of the deck: ferry crossings and the last light on Elliott Bay, one open-sky frame to end on.</p>
       </div>
@@ -955,11 +979,11 @@
       </div>
       <div class="item">
         <div class="k">Permit</div>
-        <div class="v">Because the photographer is paid, Seattle Parks wants a photography permit for the park stops (Occidental Square, the pergola triangle, Prefontaine Place): $32 per park for a four-hour block, filed 3 to 14 days ahead with the Event Scheduling Office (SPRevents@seattle.gov, 206-684-4080 option 4). Ten minutes online once the date is set. Sidewalks and the alley need nothing.</div>
+        <div class="v">Because the photographer is paid, Seattle Parks wants a photography permit for the park stops (Occidental Square, the pergola triangle, Prefontaine Place): $32 per park for a four-hour block, filed 3 to 14 days ahead with the Event Scheduling Office (SPRevents@seattle.gov, 206.684.4080 option 4). Sidewalks and the alley need nothing.</div>
       </div>
       <div class="item">
         <div class="k">The date</div>
-        <div class="v">Thursday–Saturday, mid-July through mid-September, is the sweet spot (see the timing note). Then cross-check the stadium calendars: a Seahawks, Sounders, or Mariners night two blocks south fills the square, the station, and every garage.</div>
+        <div class="v">Thursday–Saturday, late June through mid-September, is the sweet spot (see the timing note). Then cross-check the stadium calendars: a Seahawks, Sounders, or Mariners night two blocks south fills the square, the station, and every garage.</div>
       </div>
       <div class="item">
         <div class="k">The clock</div>
@@ -1013,7 +1037,7 @@
     <a href="shot-list.html">Shot list &amp; print sheet →</a>
   </nav>
   The Gilded Circuit &nbsp;·&nbsp; Pioneer Square, Seattle<br>
-  <span class="lacquer">◆</span>&nbsp; Confirm hours and access before booking &nbsp;<span class="lacquer">◆</span>
+  <span class="lacquer" aria-hidden="true">◆</span>&nbsp; Confirm hours and access before booking &nbsp;<span class="lacquer" aria-hidden="true">◆</span>
   <div class="fine">Photo credits sit under each image; map data © OpenStreetMap contributors.</div>
 </footer>
 

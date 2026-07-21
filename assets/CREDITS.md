@@ -12,7 +12,7 @@ Every image on the guide is used under its stated license; each carries a credit
 - **assets/smith-tower-chinese-room.jpg** — alusch, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Source: <https://www.flickr.com/photos/185077236@N04/49975272211>
 - **assets/smith-tower-crown.jpg** — Diego Delso, delso.photo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Source: <https://commons.wikimedia.org/wiki/File:Torre_Smith,_Seattle,_Washington,_Estados_Unidos,_2017-09-02,_DD_11.jpg>
 - **assets/smith-tower-deck.jpg** — Pamjunipero, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Source: <https://commons.wikimedia.org/wiki/File:Downtown_Seattle_sunset.jpg>
-- **assets/smith-tower-lobby-doors.jpg** — Joe Mabel, [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/). Source: <https://commons.wikimedia.org/wiki/File:Smith_Tower_interior_-_lobby_01.jpg>
+- **assets/smith-tower-lobby-doors.jpg** — Joe Mabel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Source: <https://commons.wikimedia.org/wiki/File:Smith_Tower_interior_-_lobby_01.jpg>
 - **assets/waterfall-garden-park.jpg** — Foleary70, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Source: <https://commons.wikimedia.org/wiki/File:UPS.Waterfall.Park.Seattle.jpg>
 
 The link-preview image `assets/og-cover.jpg` is a crop of assets/smith-tower-deck.jpg (Pamjunipero, CC BY-SA 4.0).

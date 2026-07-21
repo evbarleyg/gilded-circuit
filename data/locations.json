@@ -13,9 +13,9 @@
       "start_window": "3:30-4:00 PM",
       "shape": "An evening, not a full day: the square in late-afternoon light, the Arctic Club interior, then Smith Tower for golden hour into blue hour.",
       "date": null,
-      "printed_times_assume": "sunset near 8:00 PM (mid-August)",
+      "printed_times_assume": "sunset near 8:00 PM (late August)",
       "shift_rule": "The tower always gets the last hour of light; slide the earlier stops with the sunset time for the actual date.",
-      "best_evenings": "Thursday-Saturday, mid-July through mid-September. Smith Tower's observatory only runs past sunset Wed-Sun; Sky View is closed Tue/Wed in September and Mon-Wed from October; tower buyouts pre-empt public hours on specific dates.",
+      "best_evenings": "Thursday-Saturday, late June through mid-September (June has the light but grayer odds). Smith Tower's observatory only runs past sunset Wed-Sun; Sky View is closed Tue/Wed in September and Mon-Wed from October; tower buyouts pre-empt public hours on specific dates.",
       "reorder_reason": "Waterfall Garden Park's reported 5:45 PM gate moved it ahead of the square."
     },
     "sun_table": [
@@ -315,7 +315,7 @@
       "hours": {
         "status": "verified",
         "value": "Open city plaza (Seattle Parks), no gates.",
-        "note": "Whether the 1925 fountain is running or lit on a given evening is not posted - confirm on site."
+        "note": "Whether the fountain is running or lit on a given evening is not posted - confirm on site."
       },
       "access": "Walk-up",
       "contacts": [],
@@ -328,7 +328,7 @@
         "Establishing shot of the tower: fountain steps in the foreground, Smith Tower behind",
         "Wide vertical to hold the full facade"
       ],
-      "best_light": "Late afternoon; the west facade lights up",
+      "best_light": "Late afternoon: from the fountain steps you look west up Yesler at a backlit tower - the Yesler-facing (south) side warms, the face toward you is in shade; expose for the couple and let the sky go pale",
       "verification": {
         "status": "partially_verified",
         "sources": [
@@ -497,7 +497,7 @@
           "alt": "The brass Otis elevator doors and carved surrounds in Smith Tower's lobby, glowing gold",
           "author": "Joe Mabel",
           "license": "CC BY-SA 3.0",
-          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
           "source_url": "https://commons.wikimedia.org/wiki/File:Smith_Tower_interior_-_lobby_01.jpg",
           "credit_line": "Photo: Joe Mabel, via Wikimedia Commons (CC BY-SA 3.0)"
         },
@@ -677,7 +677,7 @@
       },
       "images": [],
       "in_plan": false,
-      "held_because": "Weekday office lobby that closes at 5 PM, a 12-minute walk out of the district. Not reachable on a 3:30-4:00 start; another day."
+      "held_because": "Weekday office lobby that likely closes by 5 PM (unverified), a 12-minute walk out of the district. Not reachable on a 3:30-4:00 start; another day."
     },
     {
       "id": "exchange-building",
@@ -877,7 +877,7 @@
         "occidental-square",
         "nord-alley"
       ],
-      "note": "Brick under plane trees, then the alley canyon a half-block east. Long shadows now; come back through here for the canopy lights on the way to the finale."
+      "note": "Brick under plane trees, then the alley canyon a half-block east. Long shadows now; after the tower, walk back out through here at blue hour for the canopy lights (OC-6), if the scouting walk finds them lit."
     },
     {
       "numeral": "IV",
@@ -887,7 +887,7 @@
         "prefontaine-place",
         "glass-prisms"
       ],
-      "note": "The fountain steps with Smith Tower rising behind - the establishing shot of the tower - and, on the tower's own sidewalk half a block west, the best surviving amethyst prism glass in the district, still lit by the sky."
+      "note": "The fountain steps with Smith Tower rising behind - the establishing shot of the tower, backlit from this side - and, on the tower's own sidewalk half a block west, the best surviving amethyst prism glass in the district, still lit by the sky."
     },
     {
       "numeral": "V",
@@ -924,7 +924,7 @@
         "location": "waterfall-garden-park",
         "label": "Waterfall Garden",
         "dx": 14,
-        "dy": 22,
+        "dy": -8,
         "anchor": "start"
       },
       {
@@ -956,7 +956,7 @@
         "location": "smith-tower",
         "label": "Smith Tower",
         "dx": -12,
-        "dy": 26,
+        "dy": 42,
         "anchor": "end"
       }
     ],
@@ -972,11 +972,17 @@
     "reference": [
       {
         "location": "nord-alley",
-        "label": "Nord Alley"
+        "label": "Nord Alley",
+        "dx": -8,
+        "dy": 16,
+        "anchor": "end"
       },
       {
         "location": "king-street-station",
-        "label": "King St Sta."
+        "label": "King St Sta.",
+        "dx": 7,
+        "dy": 3,
+        "anchor": "start"
       }
     ],
     "route": [

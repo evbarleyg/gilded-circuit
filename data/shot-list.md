@@ -70,7 +70,7 @@ Location: `waterfall-garden-park` (219 2nd Ave S, at S Main St). Gated pocket pa
 
 Locations: `occidental-square` (Occidental Ave S between S Washington St and S Jackson St); `nord-alley` (off S Main St, between Occidental Ave S and 2nd Ave S — the alley canyon between the garden and the square).
 
-- **Light & timing:** By ~4:50 the sun is lower in the west and the shadows across the brick are longer — the light here is better later, which is why this stop now follows the garden. The London plane trees put the plaza in dappled shade; find open shade at the edge of the canopy for faces. Nord Alley is in full building shade, soft and even — walk it west from the garden end (S Main St) into the square. Unverified: whether the permanent string lights in the tree canopy are currently lit at dusk — scout at dusk before promising the string-light frame; the OC-6 return pass on the walk out from the tower (~blue hour) still stands if they are.
+- **Light & timing:** By ~4:50 the sun is lower in the west and the shadows across the brick are longer — the light here is better later, which is why this stop follows the garden. The London plane trees put the plaza in dappled shade; find open shade at the edge of the canopy for faces. Nord Alley is in full building shade, soft and even — walk it west from the garden end (S Main St) into the square. Unverified: whether the permanent string lights in the tree canopy are currently lit at dusk — scout at dusk before promising the string-light frame; the OC-6 return pass on the walk out from the tower (~blue hour) still stands if they are.
 - **Lens / framing intent:** 35mm for the walking two-shots and the long axis of the plaza; 85mm for tight portraits against brick; the alley wants full-length verticals down the canyon.
 - **Gear:** Handheld; a small collapsible reflector kept in the hand or propped, never on a stand. Occidental Square is a city park, so the $32 parks permit for a hired photographer applies (see Gear and etiquette); Nord Alley is public right-of-way — no permit for a handheld two-person session with nothing on the pavement.
 
@@ -92,7 +92,7 @@ Locations: `occidental-square` (Occidental Ave S between S Washington St and S J
 Locations: `prefontaine-place` (the fountain steps at 3rd Ave & Yesler Way, one block east of the tower). Prism insert on the walk in: `glass-prisms` — Smith Tower's own frontage at 2nd Ave & Yesler Way, half a block west of the fountain.
 
 - **Light & timing:** The fountain sits east of Smith Tower, so this frame looks west up Yesler Way with the sun high and to the left (southwest) at 5:40: the tower's south face along Yesler is warming, its east face toward you is in shade. Expose for the couple, let the sky go pale, and flag the lens against flare; a passing cloud helps. Take the prism insert first, on the walk in past the tower: the tiles are lit from above by the sky, so 4–6 PM reads best — at dusk they go dark from street level.
-- **Access checks:** A Phase 1 renovation design for Prefontaine Place went to the preservation board in December 2025 — check for construction fencing before the day. Confirm the 1925 fountain is running that evening (its schedule is not officially posted).
+- **Access checks:** A Phase 1 renovation design for Prefontaine Place went to the preservation board in December 2025 — check for construction fencing before the day. Confirm the fountain is running that evening (its schedule is not officially posted).
 - **Lens / framing intent:** 24–35mm vertical from a low position on the fountain steps for the tower establishing frame; 50–85mm for the medium and tight frames with the tower soft behind; a 50mm straight down for the prism insert.
 - **Gear:** Public park — handheld, nothing on stands or the pavement; the $32 parks permit for a hired photographer covers this stop too. The top of the fountain steps is the low vantage point for the wide.
 
@@ -166,9 +166,9 @@ These frames were part of the original all-day plan. They are **not part of this
 | KS-3 | King Street Station | Mosaic and terrazzo floor as foreground, couple in the far third | MED | As above; camera near floor level |
 | KS-4 | King Street Station | Clock tower from S Jackson St | EST | Exterior; pairs with the rails frame |
 | JR-1 | Jackson Street rails | Streetcar rails as leading lines to the clock tower | MED | Belongs with the station set; live streetcar and traffic in the frame |
-| ST-1 | Seattle Tower (1218 3rd Ave) | Gold-relief deco lobby, the couple small at the base | EST | Weekday only and closes at 5; a 12-min uphill walk out of the district |
+| ST-1 | Seattle Tower (1218 3rd Ave) | Gold-relief deco lobby, the couple small at the base | EST | Weekday only and likely closes by 5 (unverified); a 12-min uphill walk out of the district |
 | ST-2 | Seattle Tower | Bronze elevator doors, tight portrait | TIGHT | As above; handheld only if it ever returns to the plan |
-| EB-1 | Exchange Building (821 2nd Ave) | Lobby symmetry, terrazzo underfoot | MED | Office lobby, weekdays 9 to 5 — closed by the time this shoot starts |
+| EB-1 | Exchange Building (821 2nd Ave) | Lobby symmetry, terrazzo underfoot | MED | Office lobby, no posted hours; assume weekday business hours, locked well before an evening walk gets there |
 | EB-2 | Exchange Building | Deco metalwork inserts | DET | As above |
 | US-1 | Union Station (401 S Jackson St) | The Great Hall, barrel-vaulted ceiling, half-moon clerestory windows | EST | Rentable event space, not walk-in — ask ahead if it ever returns to the plan |
 

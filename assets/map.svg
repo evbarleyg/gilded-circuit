@@ -18,7 +18,7 @@
   .m-north path,.m-scale path{fill:none;stroke:#c8a45c;stroke-width:1.2}
   .m-north text,.m-scale text{font:500 11px 'Josefin Sans','Gill Sans',sans-serif;letter-spacing:.2em;fill:#c8a45c}
   .m-water{font:italic 14px 'EB Garamond',Georgia,serif;fill:#93a196;opacity:.8}
-  .m-attr{font:400 9px 'Josefin Sans','Gill Sans',sans-serif;letter-spacing:.08em;fill:#93a196;opacity:.7}
+  .m-attr{font:400 11px 'Josefin Sans','Gill Sans',sans-serif;letter-spacing:.06em;fill:#93a196;opacity:.9}
 </style>
   <title>Walking map: the evening circuit through Pioneer Square, Seattle</title>
   <desc>Streets of Pioneer Square with the six numbered stops of the shoot in walking order, from the pergola at 1st and Yesler to Smith Tower. Map data from OpenStreetMap.</desc>
@@ -50,15 +50,15 @@
   <text class="m-streetname" x="347.9" y="377.1" transform="rotate(58.5 347.9 382.1)">2nd Ave</text>
   <path class="m-route" d="M227.4 416.9 L376.6 427.6 L405.0 522.5 L405.2 616.9 L376.9 598.6 L405.2 616.9 L356.0 616.7 L308.1 616.6 L287.9 568.4 L309.2 522.0 L405.0 522.5 L376.6 427.6 L463.9 408.9 L388.9 202.7 L392.9 407.6"/>
   <circle class="m-ref" cx="356.0" cy="616.7" r="3.2"/>
-  <text class="m-reflabel" x="363.0" y="619.7">Nord Alley</text>
+  <text class="m-reflabel" text-anchor="end" x="348.0" y="632.7">Nord Alley</text>
   <circle class="m-ref" cx="533.4" cy="803.3" r="3.2"/>
-  <text class="m-reflabel" x="540.4" y="806.3">King St Sta.</text>
+  <text class="m-reflabel" text-anchor="start" x="540.4" y="806.3">King St Sta.</text>
   <path class="m-alt" d="M449.8 122.30000000000001 L458.8 131.3 L449.8 140.3 L440.8 131.3 Z"/>
   <text class="m-label" text-anchor="start" x="461.8" y="135.3">Sky View (alt finale)</text>
   <path class="m-stop" d="M227.5 408.0 L236.5 417.0 L227.5 426.0 L218.5 417.0 Z"/>
   <text text-anchor="end" x="213.5" y="405.0"><tspan class="m-numeral">I</tspan><tspan class="m-label" dx="7">Pergola</tspan></text>
   <path class="m-stop" d="M376.9 589.6 L385.9 598.6 L376.9 607.6 L367.9 598.6 Z"/>
-  <text text-anchor="start" x="390.9" y="620.6"><tspan class="m-numeral">II</tspan><tspan class="m-label" dx="7">Waterfall Garden</tspan></text>
+  <text text-anchor="start" x="390.9" y="590.6"><tspan class="m-numeral">II</tspan><tspan class="m-label" dx="7">Waterfall Garden</tspan></text>
   <path class="m-stop" d="M287.9 559.4 L296.9 568.4 L287.9 577.4 L278.9 568.4 Z"/>
   <text text-anchor="end" x="273.9" y="572.4"><tspan class="m-numeral">III</tspan><tspan class="m-label" dx="7">Occidental Sq</tspan></text>
   <path class="m-stop" d="M463.9 399.9 L472.9 408.9 L463.9 417.9 L454.9 408.9 Z"/>
@@ -66,7 +66,7 @@
   <path class="m-stop" d="M388.9 193.7 L397.9 202.7 L388.9 211.7 L379.9 202.7 Z"/>
   <text text-anchor="start" x="402.9" y="194.7"><tspan class="m-numeral">V</tspan><tspan class="m-label" dx="7">Arctic Club</tspan></text>
   <path class="m-stop" d="M392.9 398.6 L401.9 407.6 L392.9 416.6 L383.9 407.6 Z"/>
-  <text text-anchor="end" x="380.9" y="433.6"><tspan class="m-numeral">VI</tspan><tspan class="m-label" dx="7">Smith Tower</tspan></text>
+  <text text-anchor="end" x="380.9" y="449.6"><tspan class="m-numeral">VI</tspan><tspan class="m-label" dx="7">Smith Tower</tspan></text>
   <g class="m-north"><path d="M742.0 62.0 L742.0 38.0 M737.0 48.0 L742.0 38.0 L747.0 48.0"/><text x="742.0" y="76.0" text-anchor="middle">N</text></g>
   <g class="m-scale"><path d="M34.0 871.0 L188.0 871.0 M34.0 867.0 L34.0 875.0 M188.0 867.0 L188.0 875.0"/><text x="34.0" y="863.0">500 ft</text></g>
   <text class="m-water" x="30.0" y="42.0">&#8598; waterfront overlook, 12 min west of the pergola</text>

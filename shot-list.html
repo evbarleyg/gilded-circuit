@@ -6,11 +6,16 @@
 <title>Shot list — The Gilded Circuit</title>
 <meta name="description" content="The photographer's shot list for The Gilded Circuit engagement session: an evening walking circuit through Pioneer Square, Seattle, from the pergola at 1st and Yesler to Smith Tower at golden hour.">
 <meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230a0e0c%27/%3E%3Cpath d=%27M16 5 L27 16 L16 27 L5 16 Z%27 fill=%27%23c8a45c%27/%3E%3C/svg%3E">
 <meta name="theme-color" content="#0a0e0c">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+  /* self-hosted type: no third-party requests */
+  @font-face { font-family:'Bodoni Moda'; font-style:italic; font-weight:500; font-display:swap; src:url(assets/fonts/bodoni-moda-italic-var.woff2) format('woff2'); }
+  @font-face { font-family:'Bodoni Moda'; font-style:normal; font-weight:400 700; font-display:swap; src:url(assets/fonts/bodoni-moda-normal-var.woff2) format('woff2'); }
+  @font-face { font-family:'EB Garamond'; font-style:italic; font-weight:400; font-display:swap; src:url(assets/fonts/eb-garamond-italic.woff2) format('woff2'); }
+  @font-face { font-family:'EB Garamond'; font-style:normal; font-weight:400 700; font-display:swap; src:url(assets/fonts/eb-garamond-normal-var.woff2) format('woff2'); }
+  @font-face { font-family:'Josefin Sans'; font-style:normal; font-weight:400 700; font-display:swap; src:url(assets/fonts/josefin-sans-normal-var.woff2) format('woff2'); }
+
   :root{--onyx:#0a0e0c;--emerald:#0f3d33;--emerald-deep:#0b2b24;--brass:#c8a45c;--gold-pale:#ead9a8;--ivory:#f1e9d6;--sage:#93a196;--lacquer:#7a1f24;--rule:rgba(200,164,92,.55);--rule-faint:rgba(200,164,92,.22);--display:'Bodoni Moda','Didot','Bodoni MT',serif;--serif:'EB Garamond',Georgia,serif;--util:'Josefin Sans','Gill Sans',sans-serif;}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -33,6 +38,7 @@
 
   /* ---------- Sections ---------- */
   section{margin-top:48px}
+  .masthead h1,h2,.stop h2 .num,.timeline .n,.hero li::before,.m-numeral{font-optical-sizing:none}
   h2{font-family:var(--display);font-weight:500;font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0;letter-spacing:.02em}
   .head{border-top:4px double var(--rule);padding-top:22px;margin-bottom:18px}
   .head p{margin:6px 0 0;color:var(--sage);font-style:italic}
@@ -78,7 +84,7 @@
   .m-north path,.m-scale path{fill:none;stroke:var(--brass);stroke-width:1.2}
   .m-north text,.m-scale text{font:500 11px var(--util);letter-spacing:.2em;fill:var(--brass)}
   .m-water{font:italic 14px var(--serif);fill:var(--sage);opacity:.8}
-  .m-attr{font:400 9px var(--util);letter-spacing:.08em;fill:var(--sage);opacity:.7}
+  .m-attr{font-family:var(--util);font-size:11px;letter-spacing:.06em;fill:var(--sage);opacity:.9}
 
   /* ---------- Hero five ---------- */
   .hero{list-style:none;counter-reset:hero;margin:0;padding:0;border-top:1px solid var(--rule-faint)}
@@ -99,15 +105,17 @@
 
   /* ---------- Tables ---------- */
   .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .table-wrap:focus-visible{outline:2px solid var(--gold-pale);outline-offset:3px}
   table{width:100%;border-collapse:collapse;font-size:17px}
   caption{caption-side:top;text-align:left;padding:0 0 10px;font-family:var(--util);font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage)}
   thead th{padding:10px 10px 9px;text-align:left;font-family:var(--util);font-weight:600;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-pale);background:var(--emerald-deep);border-bottom:3px double var(--rule)}
   tbody td{padding:11px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule-faint)}
-  tbody tr:last-child td{border-bottom:1px solid var(--rule)}
-  td:nth-child(1){font-family:var(--util);font-weight:500;font-size:12px;letter-spacing:.12em;color:var(--brass);white-space:nowrap}
+  tbody tr:last-child td,tbody tr:last-child th{border-bottom:1px solid var(--rule)}
+  tbody th[scope=row]{font-family:var(--util);font-weight:500;font-size:12px;letter-spacing:.12em;color:var(--brass);white-space:nowrap;text-align:left;background:none;padding:11px 10px;border-bottom:1px solid var(--rule-faint);vertical-align:top}
   td:nth-child(2){min-width:210px}
-  td:nth-child(3),td:nth-child(4){font-family:var(--util);font-weight:500;font-size:11px;letter-spacing:.16em;color:var(--sage);white-space:nowrap}
-  td:nth-child(4){text-align:center}
+  table:not(.reserve) td:nth-child(3),table:not(.reserve) td:nth-child(4){font-family:var(--util);font-weight:500;font-size:11px;letter-spacing:.16em;color:var(--sage);white-space:nowrap}
+  table:not(.reserve) td:nth-child(4){text-align:center}
+  table.reserve td:nth-child(4){font-family:var(--util);font-weight:500;font-size:11px;letter-spacing:.16em;color:var(--sage);white-space:nowrap}
   td strong{color:var(--gold-pale);font-weight:600}
   td:nth-child(5){color:var(--ivory);min-width:230px}
   table.reserve thead th{background:transparent;color:var(--sage);border-bottom:1px solid var(--rule)}
@@ -130,10 +138,12 @@
     body{font-size:17px}
     .masthead{padding-top:34px}
     .print-btn{position:static;display:inline-block;margin-top:18px}
-    .timeline{grid-template-columns:repeat(2,1fr)}
+    .timeline .t{min-height:2.7em}
+  .timeline{grid-template-columns:repeat(2,1fr)}
     .brief div{grid-template-columns:1fr;gap:2px;padding:10px 0}
     .brief dt{padding-top:0}
     table{min-width:660px;font-size:16px}
+    .table-wrap::after{content:'Swipe for type, priority and notes →';display:block;font-family:var(--util);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);padding:8px 2px 0}
     .hero li{padding-left:44px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -171,14 +181,22 @@
     thead th{background:#fff;color:#111;border:1px solid #999;font-size:7.5pt}
     tbody td{border:1px solid #999;padding:5px 6px}
     tbody tr:last-child td{border-bottom:1px solid #999}
-    td:nth-child(1),td:nth-child(3),td:nth-child(4){color:#111;font-size:8pt}
+    tbody th[scope=row],table:not(.reserve) td:nth-child(3),td:nth-child(4){color:#111;font-size:8pt}
+    tbody th[scope=row]{border:1px solid #999;background:#fff;padding:5px 6px}
     td:nth-child(2),td:nth-child(5){min-width:0}
+    table.reserve td:nth-child(2){font-size:inherit;font-family:inherit}
     td strong{color:#111}
     table.reserve thead th{color:#111}
     table.reserve td,table.reserve td:nth-child(2){color:#111}
     .hero li,.notes li{font-size:10.5pt;border-bottom:1px solid #999}
     .hero{border-top:1px solid #999}
     .notes{border-top:1px solid #999}
+    #reserve{break-before:page}
+    caption,thead tr,.head{break-after:avoid;break-inside:avoid}
+    td{white-space:normal}
+    .circuit-map{width:auto;max-height:150mm;margin:0 auto;display:block}
+    .m-street,.m-arterial,.m-ped{opacity:1;stroke:#888}
+    .m-route{stroke:#111}
     footer{margin-top:20pt;padding:8pt 0 0;text-align:left;font-size:7.5pt;border-top:1px solid #999}
   }
 </style>
@@ -258,15 +276,15 @@
   <text class="m-streetname" x="347.9" y="377.1" transform="rotate(58.5 347.9 382.1)">2nd Ave</text>
   <path class="m-route" d="M227.4 416.9 L376.6 427.6 L405.0 522.5 L405.2 616.9 L376.9 598.6 L405.2 616.9 L356.0 616.7 L308.1 616.6 L287.9 568.4 L309.2 522.0 L405.0 522.5 L376.6 427.6 L463.9 408.9 L388.9 202.7 L392.9 407.6"/>
   <circle class="m-ref" cx="356.0" cy="616.7" r="3.2"/>
-  <text class="m-reflabel" x="363.0" y="619.7">Nord Alley</text>
+  <text class="m-reflabel" text-anchor="end" x="348.0" y="632.7">Nord Alley</text>
   <circle class="m-ref" cx="533.4" cy="803.3" r="3.2"/>
-  <text class="m-reflabel" x="540.4" y="806.3">King St Sta.</text>
+  <text class="m-reflabel" text-anchor="start" x="540.4" y="806.3">King St Sta.</text>
   <path class="m-alt" d="M449.8 122.30000000000001 L458.8 131.3 L449.8 140.3 L440.8 131.3 Z"/>
   <text class="m-label" text-anchor="start" x="461.8" y="135.3">Sky View (alt finale)</text>
   <path class="m-stop" d="M227.5 408.0 L236.5 417.0 L227.5 426.0 L218.5 417.0 Z"/>
   <text text-anchor="end" x="213.5" y="405.0"><tspan class="m-numeral">I</tspan><tspan class="m-label" dx="7">Pergola</tspan></text>
   <path class="m-stop" d="M376.9 589.6 L385.9 598.6 L376.9 607.6 L367.9 598.6 Z"/>
-  <text text-anchor="start" x="390.9" y="620.6"><tspan class="m-numeral">II</tspan><tspan class="m-label" dx="7">Waterfall Garden</tspan></text>
+  <text text-anchor="start" x="390.9" y="590.6"><tspan class="m-numeral">II</tspan><tspan class="m-label" dx="7">Waterfall Garden</tspan></text>
   <path class="m-stop" d="M287.9 559.4 L296.9 568.4 L287.9 577.4 L278.9 568.4 Z"/>
   <text text-anchor="end" x="273.9" y="572.4"><tspan class="m-numeral">III</tspan><tspan class="m-label" dx="7">Occidental Sq</tspan></text>
   <path class="m-stop" d="M463.9 399.9 L472.9 408.9 L463.9 417.9 L454.9 408.9 Z"/>
@@ -274,7 +292,7 @@
   <path class="m-stop" d="M388.9 193.7 L397.9 202.7 L388.9 211.7 L379.9 202.7 Z"/>
   <text text-anchor="start" x="402.9" y="194.7"><tspan class="m-numeral">V</tspan><tspan class="m-label" dx="7">Arctic Club</tspan></text>
   <path class="m-stop" d="M392.9 398.6 L401.9 407.6 L392.9 416.6 L383.9 407.6 Z"/>
-  <text text-anchor="end" x="380.9" y="433.6"><tspan class="m-numeral">VI</tspan><tspan class="m-label" dx="7">Smith Tower</tspan></text>
+  <text text-anchor="end" x="380.9" y="449.6"><tspan class="m-numeral">VI</tspan><tspan class="m-label" dx="7">Smith Tower</tspan></text>
   <g class="m-north"><path d="M742.0 62.0 L742.0 38.0 M737.0 48.0 L742.0 38.0 L747.0 48.0"/><text x="742.0" y="76.0" text-anchor="middle">N</text></g>
   <g class="m-scale"><path d="M34.0 871.0 L188.0 871.0 M34.0 867.0 L34.0 875.0 M188.0 867.0 L188.0 875.0"/><text x="34.0" y="863.0">500 ft</text></g>
   <text class="m-water" x="30.0" y="42.0">&#8598; waterfront overlook, 12 min west of the pergola</text>
@@ -310,19 +328,19 @@
       <div><dt>Lens / framing intent</dt><dd>35mm for the pergola-and-arches establishing frame and the wide across Yesler; 85mm for the tight portrait against the ironwork; a low camera and a vertical for the totem.</dd></div>
       <div><dt>Gear</dt><dd>Public sidewalk and park triangle — handheld, nothing on stands or the pavement. The pergola triangle is a city park, so the $32 parks photography permit for a hired photographer covers it once the date is set (see Gear and etiquette). Keep the kit small: this is the start of a walking evening.</dd></div>
     </dl>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-1">
     <table>
-      <caption>Stop I · frames at the pergola</caption>
+      <caption id="cap-1">Stop I · frames at the pergola</caption>
       <thead>
         <tr><th scope="col">ID</th><th scope="col">Frame</th><th scope="col">Type</th><th scope="col">Priority</th><th scope="col">Notes</th></tr>
       </thead>
       <tbody>
-        <tr><td>PS-1</td><td>Under the iron-and-glass pergola, the Pioneer Building's arches behind</td><td>MED</td><td><strong>M</strong></td><td>The neighborhood's establishing frame; couple centered under the canopy, arches soft behind; wait out passers-by rather than fighting them</td></tr>
-        <tr><td>PS-2</td><td>Totem pole vertical</td><td>EST</td><td>N</td><td>Compose respectfully — couple to the side of the pole, never touching or leaning on it; camera low, vertical</td></tr>
-        <tr><td>PS-3</td><td>Wide of the triangle from across Yesler Way: pergola, totem, arches in one frame</td><td>EST</td><td>N</td><td>Shoot from the south sidewalk of Yesler; time it to a gap in traffic</td></tr>
-        <tr><td>PS-4</td><td>Tight portrait, the pergola's iron columns as a dark frame</td><td>TIGHT</td><td>N</td><td>The canopy shade is even; watch ornate ironwork growing out of heads — shift a step left or right</td></tr>
-        <tr><td>PS-5</td><td>Detail: cast-iron scrollwork, or the glass canopy from directly below</td><td>DET</td><td>N</td><td>Straight up; texture for the album</td></tr>
-        <tr><td>PS-6</td><td>Arrival candid on the benches under the canopy</td><td>CAND</td><td>N</td><td>First frame of the evening — let them settle before posing anything</td></tr>
+        <tr><th scope="row">PS-1</th><td>Under the iron-and-glass pergola, the Pioneer Building's arches behind</td><td>MED</td><td><strong>M</strong></td><td>The neighborhood's establishing frame; couple centered under the canopy, arches soft behind; wait out passers-by rather than fighting them</td></tr>
+        <tr><th scope="row">PS-2</th><td>Totem pole vertical</td><td>EST</td><td>N</td><td>Compose respectfully — couple to the side of the pole, never touching or leaning on it; camera low, vertical</td></tr>
+        <tr><th scope="row">PS-3</th><td>Wide of the triangle from across Yesler Way: pergola, totem, arches in one frame</td><td>EST</td><td>N</td><td>Shoot from the south sidewalk of Yesler; time it to a gap in traffic</td></tr>
+        <tr><th scope="row">PS-4</th><td>Tight portrait, the pergola's iron columns as a dark frame</td><td>TIGHT</td><td>N</td><td>The canopy shade is even; watch ornate ironwork growing out of heads — shift a step left or right</td></tr>
+        <tr><th scope="row">PS-5</th><td>Detail: cast-iron scrollwork, or the glass canopy from directly below</td><td>DET</td><td>N</td><td>Straight up; texture for the album</td></tr>
+        <tr><th scope="row">PS-6</th><td>Arrival candid on the benches under the canopy</td><td>CAND</td><td>N</td><td>First frame of the evening — let them settle before posing anything</td></tr>
       </tbody>
     </table>
     </div>
@@ -339,18 +357,18 @@
       <div><dt>Lens / framing intent</dt><dd>50mm and 85mm; the waterfall as a bright, moving background for the medium and tight frames; one slow-shutter water insert.</dd></div>
       <div><dt>Gear</dt><dd>Handheld only; no stands or tripods in the park — brace on the stone or the railing for the slow-shutter frame. The falling water is loud: direct with gestures and stay close.</dd></div>
     </dl>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-2">
     <table>
-      <caption>Stop II · frames in the garden</caption>
+      <caption id="cap-2">Stop II · frames in the garden</caption>
       <thead>
         <tr><th scope="col">ID</th><th scope="col">Frame</th><th scope="col">Type</th><th scope="col">Priority</th><th scope="col">Notes</th></tr>
       </thead>
       <tbody>
-        <tr><td>WG-1</td><td>The couple at the water — soft and green, the waterfall filling the frame behind</td><td>MED</td><td><strong>M</strong></td><td>The one green, private frame in the set; even shade; expose for faces and let the water go bright</td></tr>
-        <tr><td>WG-2</td><td>Moving-water detail</td><td>DET</td><td>N</td><td>Slow-shutter option, 1/8–1/15 s braced on the stone; no tripod</td></tr>
-        <tr><td>WG-3</td><td>Wide of the enclosure: stone, ferns, water, the couple small on the terrace</td><td>EST</td><td>N</td><td>Keep the surrounding buildings out of frame so it reads as a garden, not a courtyard</td></tr>
-        <tr><td>WG-4</td><td>Tight portrait, water bokeh behind</td><td>TIGHT</td><td>N</td><td>Longer lens; the falling water as a soft bright ground; watch mist on the front element</td></tr>
-        <tr><td>WG-5</td><td>Candid at a garden table or on the terrace steps</td><td>CAND</td><td>N</td><td>The water noise covers direction — stay close; a quiet frame before the walk into the square</td></tr>
+        <tr><th scope="row">WG-1</th><td>The couple at the water — soft and green, the waterfall filling the frame behind</td><td>MED</td><td><strong>M</strong></td><td>The one green, private frame in the set; even shade; expose for faces and let the water go bright</td></tr>
+        <tr><th scope="row">WG-2</th><td>Moving-water detail</td><td>DET</td><td>N</td><td>Slow-shutter option, 1/8–1/15 s braced on the stone; no tripod</td></tr>
+        <tr><th scope="row">WG-3</th><td>Wide of the enclosure: stone, ferns, water, the couple small on the terrace</td><td>EST</td><td>N</td><td>Keep the surrounding buildings out of frame so it reads as a garden, not a courtyard</td></tr>
+        <tr><th scope="row">WG-4</th><td>Tight portrait, water bokeh behind</td><td>TIGHT</td><td>N</td><td>Longer lens; the falling water as a soft bright ground; watch mist on the front element</td></tr>
+        <tr><th scope="row">WG-5</th><td>Candid at a garden table or on the terrace steps</td><td>CAND</td><td>N</td><td>The water noise covers direction — stay close; a quiet frame before the walk into the square</td></tr>
       </tbody>
     </table>
     </div>
@@ -363,27 +381,27 @@
     </div>
     <dl class="brief">
       <div><dt>Locations</dt><dd>Occidental Square — the brick plaza on Occidental Ave S between S Washington St and S Jackson St. Nord Alley — the alley canyon between the garden and the square, off S Main St between Occidental Ave S and 2nd Ave S.</dd></div>
-      <div><dt>Light &amp; timing</dt><dd>By ~4:50 the sun is lower in the west and the shadows across the brick are longer — the light here is better later, which is why this stop now follows the garden. The London plane trees put the plaza in dappled shade; find open shade at the edge of the canopy for faces. Nord Alley is in full building shade, soft and even — walk it west from the garden end (S Main St) into the square. Unverified: whether the permanent string lights in the tree canopy are currently lit at dusk — scout at dusk before promising the string-light frame; the OC-6 return pass on the walk out from the tower (~blue hour) still stands if they are.</dd></div>
+      <div><dt>Light &amp; timing</dt><dd>By ~4:50 the sun is lower in the west and the shadows across the brick are longer — the light here is better later, which is why this stop follows the garden. The London plane trees put the plaza in dappled shade; find open shade at the edge of the canopy for faces. Nord Alley is in full building shade, soft and even — walk it west from the garden end (S Main St) into the square. Unverified: whether the permanent string lights in the tree canopy are currently lit at dusk — scout at dusk before promising the string-light frame; the OC-6 return pass on the walk out from the tower (~blue hour) still stands if they are.</dd></div>
       <div><dt>Lens / framing intent</dt><dd>35mm for the walking two-shots and the long axis of the plaza; 85mm for tight portraits against brick; the alley wants full-length verticals down the canyon.</dd></div>
       <div><dt>Gear</dt><dd>Handheld; a small collapsible reflector kept in the hand or propped, never on a stand. Occidental Square is a city park, so the $32 parks permit for a hired photographer applies (see Gear and etiquette); Nord Alley is public right-of-way — no permit for a handheld two-person session with nothing on the pavement.</dd></div>
     </dl>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-3">
     <table>
-      <caption>Stop III · frames in the square and the alley</caption>
+      <caption id="cap-3">Stop III · frames in the square and the alley</caption>
       <thead>
         <tr><th scope="col">ID</th><th scope="col">Frame</th><th scope="col">Type</th><th scope="col">Priority</th><th scope="col">Notes</th></tr>
       </thead>
       <tbody>
-        <tr><td>OC-1</td><td>Long axis of the plaza under the plane trees, brick receding</td><td>EST</td><td>N</td><td>Long shadows across the brick by now; couple walking away from or toward the camera; keep café tables and passers-by soft</td></tr>
-        <tr><td>OC-2</td><td>Walking two-shot in the open shade at the canopy's edge</td><td>MED</td><td><strong>M</strong></td><td>The loose, laughing frame of the set; shoot several passes; watch for spotty dapple on faces</td></tr>
-        <tr><td>OC-3</td><td>Tight portrait against dark brick, canopy shade</td><td>TIGHT</td><td>N</td><td>Longer lens; the surrounding brick walls as a warm out-of-focus ground; reflector to lift the eyes</td></tr>
-        <tr><td>OC-4</td><td>Detail: hands and ring against brick or plane-tree bark</td><td>DET</td><td>N</td><td>Small reflector, hand-held; nothing on a stand</td></tr>
-        <tr><td>OC-5</td><td>Café-table candid, coffee in hand, plaza life behind</td><td>CAND</td><td>N</td><td>Order something and use a table; ambient only</td></tr>
-        <tr><td>OC-6</td><td>Return pass at dusk: walking under the café string lights</td><td>MED</td><td><strong>M</strong></td><td>Hero frame — not shot at this stop; pick it up on the walk out from the tower once the lights are on (~blue hour), if the scouting walk confirmed they light at dusk; fast glass, high ISO</td></tr>
-        <tr><td>NA-1</td><td>Nord Alley brick canyon, fire escapes, café lights strung overhead</td><td>MED</td><td>N</td><td>Full-length editorial, vertical, down the canyon; enter from the S Main St end</td></tr>
-        <tr><td>NA-2</td><td>Tight against the alley brick or a mural panel</td><td>TIGHT</td><td>N</td><td>Open shade in the canyon is soft and even at this hour</td></tr>
-        <tr><td>NA-3</td><td>Detail: overhead light strands against the sky slot, or fire-escape geometry</td><td>DET</td><td>N</td><td>Straight up; texture for the album</td></tr>
-        <tr><td>NA-4</td><td>Candid walking away down the alley, backs to camera</td><td>CAND</td><td>N</td><td>Loose; let them lead</td></tr>
+        <tr><th scope="row">OC-1</th><td>Long axis of the plaza under the plane trees, brick receding</td><td>EST</td><td>N</td><td>Long shadows across the brick by now; couple walking away from or toward the camera; keep café tables and passers-by soft</td></tr>
+        <tr><th scope="row">OC-2</th><td>Walking two-shot in the open shade at the canopy's edge</td><td>MED</td><td><strong>M</strong></td><td>The loose, laughing frame of the set; shoot several passes; watch for spotty dapple on faces</td></tr>
+        <tr><th scope="row">OC-3</th><td>Tight portrait against dark brick, canopy shade</td><td>TIGHT</td><td>N</td><td>Longer lens; the surrounding brick walls as a warm out-of-focus ground; reflector to lift the eyes</td></tr>
+        <tr><th scope="row">OC-4</th><td>Detail: hands and ring against brick or plane-tree bark</td><td>DET</td><td>N</td><td>Small reflector, hand-held; nothing on a stand</td></tr>
+        <tr><th scope="row">OC-5</th><td>Café-table candid, coffee in hand, plaza life behind</td><td>CAND</td><td>N</td><td>Order something and use a table; ambient only</td></tr>
+        <tr><th scope="row">OC-6</th><td>Return pass at dusk: walking under the café string lights</td><td>MED</td><td><strong>M</strong></td><td>Hero frame — not shot at this stop; pick it up on the walk out from the tower once the lights are on (~blue hour), if the scouting walk confirmed they light at dusk; fast glass, high ISO</td></tr>
+        <tr><th scope="row">NA-1</th><td>Nord Alley brick canyon, fire escapes, café lights strung overhead</td><td>MED</td><td>N</td><td>Full-length editorial, vertical, down the canyon; enter from the S Main St end</td></tr>
+        <tr><th scope="row">NA-2</th><td>Tight against the alley brick or a mural panel</td><td>TIGHT</td><td>N</td><td>Open shade in the canyon is soft and even at this hour</td></tr>
+        <tr><th scope="row">NA-3</th><td>Detail: overhead light strands against the sky slot, or fire-escape geometry</td><td>DET</td><td>N</td><td>Straight up; texture for the album</td></tr>
+        <tr><th scope="row">NA-4</th><td>Candid walking away down the alley, backs to camera</td><td>CAND</td><td>N</td><td>Loose; let them lead</td></tr>
       </tbody>
     </table>
     </div>
@@ -397,23 +415,23 @@
     <dl class="brief">
       <div><dt>Locations</dt><dd>The fountain steps at 3rd Ave &amp; Yesler Way, one block east of the tower. Prism insert on the walk in: Smith Tower's own frontage at 2nd Ave &amp; Yesler Way, half a block west of the fountain.</dd></div>
       <div><dt>Light &amp; timing</dt><dd>The fountain sits east of Smith Tower, so this frame looks west up Yesler Way with the sun high and to the left (southwest) at 5:40: the tower's south face along Yesler is warming, its east face toward you is in shade. Expose for the couple, let the sky go pale, and flag the lens against flare; a passing cloud helps. Take the prism insert first, on the walk in past the tower: the tiles are lit from above by the sky, so 4–6 PM reads best — at dusk they go dark from street level.</dd></div>
-      <div><dt>Access checks</dt><dd>A Phase 1 renovation design for Prefontaine Place went to the preservation board in December 2025 — check for construction fencing before the day. Confirm the 1925 fountain is running that evening (its schedule is not officially posted).</dd></div>
+      <div><dt>Access checks</dt><dd>A Phase 1 renovation design for Prefontaine Place went to the preservation board in December 2025 — check for construction fencing before the day. Confirm the fountain is running that evening (its schedule is not officially posted).</dd></div>
       <div><dt>Lens / framing intent</dt><dd>24–35mm vertical from a low position on the fountain steps for the tower establishing frame; 50–85mm for the medium and tight frames with the tower soft behind; a 50mm straight down for the prism insert.</dd></div>
       <div><dt>Gear</dt><dd>Public park — handheld, nothing on stands or the pavement; the $32 parks permit for a hired photographer covers this stop too. The top of the fountain steps is the low vantage point for the wide.</dd></div>
     </dl>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-4">
     <table>
-      <caption>Stop IV · frames at the fountain and the prism insert</caption>
+      <caption id="cap-4">Stop IV · frames at the fountain and the prism insert</caption>
       <thead>
         <tr><th scope="col">ID</th><th scope="col">Frame</th><th scope="col">Type</th><th scope="col">Priority</th><th scope="col">Notes</th></tr>
       </thead>
       <tbody>
-        <tr><td>GP-1</td><td>Sidewalk glass prisms on Smith Tower's frontage, the couple's feet at the panel edge</td><td>DET</td><td>N</td><td>The best-preserved amethyst prisms in the district (2nd Ave &amp; Yesler, restored 2017), half a block west of the fountain — take it on the walk in; daylight only, the tiles go dark from the street at dusk</td></tr>
-        <tr><td>PF-1</td><td>Fountain steps in the foreground, Smith Tower rising directly behind</td><td>EST</td><td><strong>M</strong></td><td>The establishing shot of the tower itself; vertical; camera low on the steps, wide lens; keep the pyramid crown in frame</td></tr>
-        <tr><td>PF-2</td><td>Medium two-shot on the steps, the tower soft above and behind</td><td>MED</td><td>N</td><td>Step up in focal length; angle them toward the western light rather than square to camera</td></tr>
-        <tr><td>PF-3</td><td>Tight portrait, fountain water and stone as the ground</td><td>TIGHT</td><td>N</td><td>Turn 90° off the tower axis to keep the sun off the front element</td></tr>
-        <tr><td>PF-4</td><td>Detail: hands on the fountain stone, water over the lip</td><td>DET</td><td>N</td><td>Quick insert — only if the fountain is running</td></tr>
-        <tr><td>PF-5</td><td>Candid on the steps, looking up at the tower</td><td>CAND</td><td>N</td><td>The "we're going up there" frame; loose</td></tr>
+        <tr><th scope="row">GP-1</th><td>Sidewalk glass prisms on Smith Tower's frontage, the couple's feet at the panel edge</td><td>DET</td><td>N</td><td>The best-preserved amethyst prisms in the district (2nd Ave &amp; Yesler, restored 2017), half a block west of the fountain — take it on the walk in; daylight only, the tiles go dark from the street at dusk</td></tr>
+        <tr><th scope="row">PF-1</th><td>Fountain steps in the foreground, Smith Tower rising directly behind</td><td>EST</td><td><strong>M</strong></td><td>The establishing shot of the tower itself; vertical; camera low on the steps, wide lens; keep the pyramid crown in frame</td></tr>
+        <tr><th scope="row">PF-2</th><td>Medium two-shot on the steps, the tower soft above and behind</td><td>MED</td><td>N</td><td>Step up in focal length; angle them toward the western light rather than square to camera</td></tr>
+        <tr><th scope="row">PF-3</th><td>Tight portrait, fountain water and stone as the ground</td><td>TIGHT</td><td>N</td><td>Turn 90° off the tower axis to keep the sun off the front element</td></tr>
+        <tr><th scope="row">PF-4</th><td>Detail: hands on the fountain stone, water over the lip</td><td>DET</td><td>N</td><td>Quick insert — only if the fountain is running</td></tr>
+        <tr><th scope="row">PF-5</th><td>Candid on the steps, looking up at the tower</td><td>CAND</td><td>N</td><td>The "we're going up there" frame; loose</td></tr>
       </tbody>
     </table>
     </div>
@@ -431,20 +449,20 @@
       <div><dt>Lens / framing intent</dt><dd>24mm level and dead center for the dome; 50mm on the grand staircase; a fast 35 or 50 wide open in the bar; a long lens (200mm+) from across 3rd Ave for the cornice.</dd></div>
       <div><dt>Gear</dt><dd>A booked Dome Room allows the full kit — one light on a stand to lift the room, a tripod for the wide. The Polar Bar and the lobby are handheld only: fast glass, high ISO, no flash, no stands.</dd></div>
     </dl>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-5">
     <table>
-      <caption>Stop V · frames at the Arctic Club</caption>
+      <caption id="cap-5">Stop V · frames at the Arctic Club</caption>
       <thead>
         <tr><th scope="col">ID</th><th scope="col">Frame</th><th scope="col">Type</th><th scope="col">Priority</th><th scope="col">Notes</th></tr>
       </thead>
       <tbody>
-        <tr><td>AC-1</td><td>Under the stained-glass dome, centered and symmetrical</td><td>EST</td><td><strong>M</strong></td><td>Wide lens, camera level and dead center; only if the Dome Room is confirmed free or booked — ask the hotel before the day</td></tr>
-        <tr><td>AC-2</td><td>Grand staircase — one on the stair, one at the rail</td><td>MED</td><td>N</td><td>Editorial pose; mahogany and the glass above; watch mixed color from windows and tungsten</td></tr>
-        <tr><td>AC-3</td><td>Polar Bar low-light candid</td><td>CAND</td><td>N</td><td>Second-floor lobby bar, open from 3 PM; handheld only; fast glass wide open, high ISO; ask staff before other guests are in frame; embrace the tungsten</td></tr>
-        <tr><td>AC-4</td><td>Walrus-head cornice, exterior</td><td>DET</td><td>N</td><td>The terra-cotta walrus heads ring the third-floor line — telephoto from across 3rd Ave on the walk in, while the facade still has daylight</td></tr>
-        <tr><td>AC-5</td><td>Tight portrait by a lobby window, mahogany behind</td><td>TIGHT</td><td>N</td><td>Window light; keep it quick and courteous — this is a working hotel lobby</td></tr>
-        <tr><td>AC-6</td><td>Detail: a segment of the stained-glass dome, or brass and mahogany fittings</td><td>DET</td><td>N</td><td>Straight up under the dome; a piece of the ceiling for the album</td></tr>
-        <tr><td>AC-7</td><td>Candid on the grand staircase between setups</td><td>CAND</td><td>N</td><td>Loose; the second candid if the bar is busy</td></tr>
+        <tr><th scope="row">AC-1</th><td>Under the stained-glass dome, centered and symmetrical</td><td>EST</td><td><strong>M</strong></td><td>Wide lens, camera level and dead center; only if the Dome Room is confirmed free or booked — ask the hotel before the day</td></tr>
+        <tr><th scope="row">AC-2</th><td>Grand staircase — one on the stair, one at the rail</td><td>MED</td><td>N</td><td>Editorial pose; mahogany and the glass above; watch mixed color from windows and tungsten</td></tr>
+        <tr><th scope="row">AC-3</th><td>Polar Bar low-light candid</td><td>CAND</td><td>N</td><td>Second-floor lobby bar, open from 3 PM; handheld only; fast glass wide open, high ISO; ask staff before other guests are in frame; embrace the tungsten</td></tr>
+        <tr><th scope="row">AC-4</th><td>Walrus-head cornice, exterior</td><td>DET</td><td>N</td><td>The terra-cotta walrus heads ring the third-floor line — telephoto from across 3rd Ave on the walk in, while the facade still has daylight</td></tr>
+        <tr><th scope="row">AC-5</th><td>Tight portrait by a lobby window, mahogany behind</td><td>TIGHT</td><td>N</td><td>Window light; keep it quick and courteous — this is a working hotel lobby</td></tr>
+        <tr><th scope="row">AC-6</th><td>Detail: a segment of the stained-glass dome, or brass and mahogany fittings</td><td>DET</td><td>N</td><td>Straight up under the dome; a piece of the ceiling for the album</td></tr>
+        <tr><th scope="row">AC-7</th><td>Candid on the grand staircase between setups</td><td>CAND</td><td>N</td><td>Loose; the second candid if the bar is busy</td></tr>
       </tbody>
     </table>
     </div>
@@ -462,29 +480,29 @@
       <div><dt>Lens / framing intent</dt><dd>35mm for the lobby cage and the deck wides; 50mm for the Chinese Room symmetry; 85mm for the golden tight at the parapet; a fast 24–50 wide open at the bar window.</dd></div>
       <div><dt>Gear</dt><dd>Handheld only in the lobby and the Chinese Room during general admission hours. A booked photoshoot window with a private escort allows the full kit in the Chinese Room and on the deck (one light on a stand, a tripod for the interiors); on the deck, wind and other guests make handheld the practical default. Fast glass and clean high ISO for blue hour and the bar; no flash in the Observatory Bar.</dd></div>
     </dl>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-6">
     <table>
-      <caption>Stop VI · frames at the tower, the bar, and the alternates</caption>
+      <caption id="cap-6">Stop VI · frames at the tower, the bar, and the alternates</caption>
       <thead>
         <tr><th scope="col">ID</th><th scope="col">Frame</th><th scope="col">Type</th><th scope="col">Priority</th><th scope="col">Notes</th></tr>
       </thead>
       <tbody>
-        <tr><td>SM-1</td><td>Lobby: tight portrait framed by the brass elevator cage doors</td><td>TIGHT</td><td><strong>M</strong></td><td>Onyx and marble surround; handheld during general hours; ask the escort for a clear moment between elevator runs</td></tr>
-        <tr><td>SM-2</td><td>Lobby wide: mosaic ceiling, marble, the brass cages down the hall</td><td>EST</td><td>N</td><td>Symmetry, centered; brace on a wall — no tripod unless the lobby is part of the booking</td></tr>
-        <tr><td>SM-3</td><td>Chinese Room: the Wishing Chair beneath the carved teak ceiling</td><td>MED</td><td><strong>M</strong></td><td>Symmetrical; both seated, or one seated and one standing behind; a booked window allows a light on a stand, otherwise handheld and window light</td></tr>
-        <tr><td>SM-4</td><td>Carved-ceiling detail</td><td>DET</td><td>N</td><td>Straight up at the teak</td></tr>
-        <tr><td>SM-5</td><td>Open-air deck, west parapet, the sun dropping over Elliott Bay</td><td>MED</td><td><strong>M</strong></td><td>The hero frame: the last 40 minutes before sunset; wind on hair and dress; keep them a step back from the parapet fencing</td></tr>
-        <tr><td>SM-6</td><td>Deck wide, the pyramid crown overhead</td><td>EST</td><td>N</td><td>Vertical, looking up the shaft</td></tr>
-        <tr><td>SM-7</td><td>East side of the deck, the city stacked behind in the afterglow</td><td>MED</td><td>N</td><td>After the sun is down the east glass towers hold color; use it if the west parapet is crowded</td></tr>
-        <tr><td>SM-8</td><td>Golden tight at the west parapet: backlit hair, or faces turned into the light</td><td>TIGHT</td><td>N</td><td>The tight version of SM-5 in the last minutes of sun</td></tr>
-        <tr><td>SM-9</td><td>Detail: hands on the parapet rail, ferries small on the bay below</td><td>DET</td><td>N</td><td>Longer lens over their shoulders</td></tr>
-        <tr><td>SM-10</td><td>Deck candid between poses — wind, laughing</td><td>CAND</td><td>N</td><td>Keep shooting between setups; the deck loosens people up</td></tr>
-        <tr><td>OB-1</td><td>Observatory Bar: window-table candid, cocktails, city lights soft behind</td><td>CAND</td><td><strong>M</strong></td><td>15–45 min after sunset; first-come seating, so claim the window table early; fast glass wide open, high ISO; sit them close to the glass to balance the window against the warm room; let them actually have the drink</td></tr>
-        <tr><td>OB-2</td><td>Bar interior, the speakeasy detail</td><td>DET</td><td>N</td><td>Ambient only, no flash; ask before other guests are in frame</td></tr>
-        <tr><td>OB-3</td><td>Posed two-shot at the window, the lit city behind</td><td>MED</td><td>N</td><td>Meter for the glass and lift faces with the room's own light; the posed cousin of OB-1</td></tr>
-        <tr><td>SV-1</td><td>Sky View: silhouettes against the floor-to-ceiling glass at blue hour</td><td>MED</td><td>N</td><td>Alternate finale — swap in for the bar; timed 30-minute entry, personal tripods allowed; buy tickets in advance and clear anything professional with marketing@skyviewobservatory.com</td></tr>
-        <tr><td>SV-2</td><td>Sky View: looking down on Smith Tower's lit crown</td><td>EST</td><td>N</td><td>Reflections are the enemy — lens close to the glass, shade it with a jacket, kill your own light</td></tr>
-        <tr><td>OW-1</td><td>Overlook Walk: sunset over Elliott Bay</td><td>EST</td><td>N</td><td>Fallback finale only — if the tower booking falls through, the waterfront overlook takes the last light instead of the deck; not on this walk otherwise</td></tr>
+        <tr><th scope="row">SM-1</th><td>Lobby: tight portrait framed by the brass elevator cage doors</td><td>TIGHT</td><td><strong>M</strong></td><td>Onyx and marble surround; handheld during general hours; ask the escort for a clear moment between elevator runs</td></tr>
+        <tr><th scope="row">SM-2</th><td>Lobby wide: mosaic ceiling, marble, the brass cages down the hall</td><td>EST</td><td>N</td><td>Symmetry, centered; brace on a wall — no tripod unless the lobby is part of the booking</td></tr>
+        <tr><th scope="row">SM-3</th><td>Chinese Room: the Wishing Chair beneath the carved teak ceiling</td><td>MED</td><td><strong>M</strong></td><td>Symmetrical; both seated, or one seated and one standing behind; a booked window allows a light on a stand, otherwise handheld and window light</td></tr>
+        <tr><th scope="row">SM-4</th><td>Carved-ceiling detail</td><td>DET</td><td>N</td><td>Straight up at the teak</td></tr>
+        <tr><th scope="row">SM-5</th><td>Open-air deck, west parapet, the sun dropping over Elliott Bay</td><td>MED</td><td><strong>M</strong></td><td>The hero frame: the last 40 minutes before sunset; wind on hair and dress; keep them a step back from the parapet fencing</td></tr>
+        <tr><th scope="row">SM-6</th><td>Deck wide, the pyramid crown overhead</td><td>EST</td><td>N</td><td>Vertical, looking up the shaft</td></tr>
+        <tr><th scope="row">SM-7</th><td>East side of the deck, the city stacked behind in the afterglow</td><td>MED</td><td>N</td><td>After the sun is down the east glass towers hold color; use it if the west parapet is crowded</td></tr>
+        <tr><th scope="row">SM-8</th><td>Golden tight at the west parapet: backlit hair, or faces turned into the light</td><td>TIGHT</td><td>N</td><td>The tight version of SM-5 in the last minutes of sun</td></tr>
+        <tr><th scope="row">SM-9</th><td>Detail: hands on the parapet rail, ferries small on the bay below</td><td>DET</td><td>N</td><td>Longer lens over their shoulders</td></tr>
+        <tr><th scope="row">SM-10</th><td>Deck candid between poses — wind, laughing</td><td>CAND</td><td>N</td><td>Keep shooting between setups; the deck loosens people up</td></tr>
+        <tr><th scope="row">OB-1</th><td>Observatory Bar: window-table candid, cocktails, city lights soft behind</td><td>CAND</td><td><strong>M</strong></td><td>15–45 min after sunset; first-come seating, so claim the window table early; fast glass wide open, high ISO; sit them close to the glass to balance the window against the warm room; let them actually have the drink</td></tr>
+        <tr><th scope="row">OB-2</th><td>Bar interior, the speakeasy detail</td><td>DET</td><td>N</td><td>Ambient only, no flash; ask before other guests are in frame</td></tr>
+        <tr><th scope="row">OB-3</th><td>Posed two-shot at the window, the lit city behind</td><td>MED</td><td>N</td><td>Meter for the glass and lift faces with the room's own light; the posed cousin of OB-1</td></tr>
+        <tr><th scope="row">SV-1</th><td>Sky View: silhouettes against the floor-to-ceiling glass at blue hour</td><td>MED</td><td>N</td><td>Alternate finale — swap in for the bar; timed 30-minute entry, personal tripods allowed; buy tickets in advance and clear anything professional with marketing@skyviewobservatory.com</td></tr>
+        <tr><th scope="row">SV-2</th><td>Sky View: looking down on Smith Tower's lit crown</td><td>EST</td><td>N</td><td>Reflections are the enemy — lens close to the glass, shade it with a jacket, kill your own light</td></tr>
+        <tr><th scope="row">OW-1</th><td>Overlook Walk: sunset over Elliott Bay</td><td>EST</td><td>N</td><td>Fallback finale only — if the tower booking falls through, the waterfront overlook takes the last light instead of the deck; not on this walk otherwise</td></tr>
       </tbody>
     </table>
     </div>
@@ -500,23 +518,23 @@
       <h2>Held in reserve — not on this walk</h2>
       <p>These frames were part of the original all-day plan. They are not part of this shoot: the office lobbies close before an evening walk reaches them, and King Street Station's calm windows fall inside the tower's golden and blue hour. Keep them for a possible separate session.</p>
     </div>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-labelledby="cap-7">
     <table class="reserve">
-      <caption>Reserve frames · held, not scheduled</caption>
+      <caption id="cap-7">Reserve frames · held, not scheduled</caption>
       <thead>
         <tr><th scope="col">ID</th><th scope="col">Location</th><th scope="col">Frame</th><th scope="col">Type</th><th scope="col">Why it is held</th></tr>
       </thead>
       <tbody>
-        <tr><td>KS-1</td><td>King Street Station, 303 S Jackson St</td><td>Long axis of the restored waiting room, coffered ceiling and chandeliers overhead</td><td>EST</td><td>The hall is open until 11 PM daily, but weekdays it is packed 3:15–6:30 PM (Sounder trains every ~20 min, plus Empire Builder 4:55 PM and Cascades 5:40 and 6:00 PM boardings); the calm windows — about 6:45–7:30 PM and after 8:15 PM — collide with the tower's golden and blue hour. Handheld casual photography is within Amtrak's written policy; anything staged goes to the station manager</td></tr>
-        <tr><td>KS-2</td><td>King Street Station</td><td>Chandelier bokeh portrait against the white plaster</td><td>TIGHT</td><td>As above; longer lens, wide open</td></tr>
-        <tr><td>KS-3</td><td>King Street Station</td><td>Mosaic and terrazzo floor as foreground, couple in the far third</td><td>MED</td><td>As above; camera near floor level</td></tr>
-        <tr><td>KS-4</td><td>King Street Station</td><td>Clock tower from S Jackson St</td><td>EST</td><td>Exterior; pairs with the rails frame</td></tr>
-        <tr><td>JR-1</td><td>Jackson Street rails</td><td>Streetcar rails as leading lines to the clock tower</td><td>MED</td><td>Belongs with the station set; live streetcar and traffic in the frame</td></tr>
-        <tr><td>ST-1</td><td>Seattle Tower, 1218 3rd Ave</td><td>Gold-relief deco lobby, the couple small at the base</td><td>EST</td><td>Weekday only and closes at 5; a 12-min uphill walk out of the district</td></tr>
-        <tr><td>ST-2</td><td>Seattle Tower</td><td>Bronze elevator doors, tight portrait</td><td>TIGHT</td><td>As above; handheld only if it ever returns to the plan</td></tr>
-        <tr><td>EB-1</td><td>Exchange Building, 821 2nd Ave</td><td>Lobby symmetry, terrazzo underfoot</td><td>MED</td><td>Office lobby, weekdays 9 to 5 — closed by the time this shoot starts</td></tr>
-        <tr><td>EB-2</td><td>Exchange Building</td><td>Deco metalwork inserts</td><td>DET</td><td>As above</td></tr>
-        <tr><td>US-1</td><td>Union Station, 401 S Jackson St</td><td>The Great Hall, barrel-vaulted ceiling, half-moon clerestory windows</td><td>EST</td><td>Rentable event space, not walk-in — ask ahead if it ever returns to the plan</td></tr>
+        <tr><th scope="row">KS-1</th><td>King Street Station, 303 S Jackson St</td><td>Long axis of the restored waiting room, coffered ceiling and chandeliers overhead</td><td>EST</td><td>The hall is open until 11 PM daily, but weekdays it is packed 3:15–6:30 PM (Sounder trains every ~20 min, plus Empire Builder 4:55 PM and Cascades 5:40 and 6:00 PM boardings); the calm windows — about 6:45–7:30 PM and after 8:15 PM — collide with the tower's golden and blue hour. Handheld casual photography is within Amtrak's written policy; anything staged goes to the station manager</td></tr>
+        <tr><th scope="row">KS-2</th><td>King Street Station</td><td>Chandelier bokeh portrait against the white plaster</td><td>TIGHT</td><td>As above; longer lens, wide open</td></tr>
+        <tr><th scope="row">KS-3</th><td>King Street Station</td><td>Mosaic and terrazzo floor as foreground, couple in the far third</td><td>MED</td><td>As above; camera near floor level</td></tr>
+        <tr><th scope="row">KS-4</th><td>King Street Station</td><td>Clock tower from S Jackson St</td><td>EST</td><td>Exterior; pairs with the rails frame</td></tr>
+        <tr><th scope="row">JR-1</th><td>Jackson Street rails</td><td>Streetcar rails as leading lines to the clock tower</td><td>MED</td><td>Belongs with the station set; live streetcar and traffic in the frame</td></tr>
+        <tr><th scope="row">ST-1</th><td>Seattle Tower, 1218 3rd Ave</td><td>Gold-relief deco lobby, the couple small at the base</td><td>EST</td><td>Weekday only and likely closes by 5 (unverified); a 12-min uphill walk out of the district</td></tr>
+        <tr><th scope="row">ST-2</th><td>Seattle Tower</td><td>Bronze elevator doors, tight portrait</td><td>TIGHT</td><td>As above; handheld only if it ever returns to the plan</td></tr>
+        <tr><th scope="row">EB-1</th><td>Exchange Building, 821 2nd Ave</td><td>Lobby symmetry, terrazzo underfoot</td><td>MED</td><td>Office lobby, no posted hours; assume weekday business hours, locked well before an evening walk gets there</td></tr>
+        <tr><th scope="row">EB-2</th><td>Exchange Building</td><td>Deco metalwork inserts</td><td>DET</td><td>As above</td></tr>
+        <tr><th scope="row">US-1</th><td>Union Station, 401 S Jackson St</td><td>The Great Hall, barrel-vaulted ceiling, half-moon clerestory windows</td><td>EST</td><td>Rentable event space, not walk-in — ask ahead if it ever returns to the plan</td></tr>
       </tbody>
     </table>
     </div>
