@@ -1,0 +1,807 @@
+{
+  "meta": {
+    "project": "gilded-circuit",
+    "area": "Pioneer Square, Seattle, WA",
+    "anchor": "smith-tower",
+    "walk_times_measured_from": "Smith Tower front door, 506 2nd Ave",
+    "status_legend": {
+      "verified": "Confirmed against an official source; sources and date logged",
+      "reported": "From a directory or listing; not yet confirmed against the venue",
+      "to_verify": "Draft value or unknown; confirm before publishing"
+    },
+    "plan": {
+      "start_window": "3:30-4:00 PM",
+      "shape": "An evening, not a full day: the square in late-afternoon light, the Arctic Club interior, then Smith Tower for golden hour into blue hour.",
+      "date": null,
+      "printed_times_assume": "sunset near 8:00 PM (mid-August)",
+      "shift_rule": "The tower always gets the last hour of light; slide the earlier stops with the sunset time for the actual date."
+    }
+  },
+  "locations": [
+    {
+      "id": "pioneer-square-pergola",
+      "name": "Pioneer Square Pergola",
+      "category": "street",
+      "era_style": "1909 Victorian iron-and-glass pergola",
+      "address": "1st Ave & Yesler Way, Seattle, WA 98104",
+      "cross_streets": "1st Ave & Yesler Way",
+      "latitude": 47.6018236,
+      "longitude": -122.3339435,
+      "walk_from_anchor": "1 block",
+      "hours": {
+        "status": "verified",
+        "value": "Public, always accessible",
+        "note": null
+      },
+      "access": "Walk-up",
+      "contacts": [],
+      "photo_policy": {
+        "status": "verified",
+        "value": "Public space, no permission needed for handheld",
+        "source": null
+      },
+      "frames": [
+        "Portrait under the ironwork with the Pioneer Building's Romanesque arches behind",
+        "The Tlingit totem pole as a vertical"
+      ],
+      "best_light": "Late afternoon",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Coordinates confirmed; hours are self-evident"
+      },
+      "images": [],
+      "in_plan": true
+    },
+    {
+      "id": "glass-prisms",
+      "name": "Sidewalk glass prisms",
+      "category": "street",
+      "era_style": "Amethyst glass sidewalk lights over the underground",
+      "address": "Sidewalks along 1st Ave S and around Pioneer Square",
+      "cross_streets": "1st Ave S near Yesler Way",
+      "latitude": 47.60047,
+      "longitude": -122.33424,
+      "walk_from_anchor": "1-2 blocks",
+      "hours": {
+        "status": "verified",
+        "value": "Public, always accessible",
+        "note": null
+      },
+      "access": "Walk-up",
+      "contacts": [],
+      "photo_policy": {
+        "status": "verified",
+        "value": "Public space",
+        "source": null
+      },
+      "frames": [
+        "Detail frame at dusk, tiles glowing from below",
+        "Shoes-and-prisms insert"
+      ],
+      "best_light": "Dusk",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Identify the best-preserved panel and pin its coordinates"
+      },
+      "images": [],
+      "coordinate_note": "Coordinates approximate: mid-block on 1st Ave S between S Washington and S Main; confirm the best-preserved panel and re-pin.",
+      "in_plan": true
+    },
+    {
+      "id": "occidental-square",
+      "name": "Occidental Square",
+      "category": "street",
+      "era_style": "Brick plaza under London plane trees",
+      "address": "Occidental Ave S between S Washington St and S Jackson St",
+      "cross_streets": "Occidental Ave S & S Main St",
+      "latitude": 47.600477,
+      "longitude": -122.333147,
+      "walk_from_anchor": "2 blocks",
+      "hours": {
+        "status": "verified",
+        "value": "Public, always accessible",
+        "note": null
+      },
+      "access": "Walk-up",
+      "contacts": [],
+      "photo_policy": {
+        "status": "verified",
+        "value": "Public space",
+        "source": null
+      },
+      "frames": [
+        "String lights at dusk under the plane trees",
+        "Brick, ivy, and long shadows midafternoon"
+      ],
+      "best_light": "Late afternoon into dusk",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Geocode; confirm string lights are up in season"
+      },
+      "images": [],
+      "in_plan": true
+    },
+    {
+      "id": "nord-alley",
+      "name": "Nord Alley",
+      "category": "street",
+      "era_style": "Brick alley with art installations and café lights",
+      "address": "Off S Main St, between Occidental Ave S and 2nd Ave S",
+      "cross_streets": "S Main St, half a block east of Occidental Ave S",
+      "latitude": 47.600048,
+      "longitude": -122.332249,
+      "walk_from_anchor": "2 blocks",
+      "hours": {
+        "status": "verified",
+        "value": "Public, always accessible",
+        "note": null
+      },
+      "access": "Walk-up",
+      "contacts": [],
+      "photo_policy": {
+        "status": "verified",
+        "value": "Public space",
+        "source": null
+      },
+      "frames": [
+        "Brick canyon, fire escapes, café lights overhead",
+        "Editorial full-length with alley depth behind"
+      ],
+      "best_light": "Late afternoon; dusk if the lights are on",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Geocode; confirm exact alley placement and current installations"
+      },
+      "images": [],
+      "coordinate_note": "Pin is the alley's north entrance on S Main St; the alley runs south to S King St.",
+      "in_plan": true
+    },
+    {
+      "id": "waterfall-garden-park",
+      "name": "Waterfall Garden Park",
+      "category": "street",
+      "era_style": "Pocket park with a 22-foot waterfall",
+      "address": "219 2nd Ave S, Seattle, WA 98104",
+      "cross_streets": "2nd Ave S & S Main St",
+      "latitude": 47.600209,
+      "longitude": -122.331973,
+      "walk_from_anchor": "2 blocks",
+      "hours": {
+        "status": "to_verify",
+        "value": "Gated pocket park with daytime hours",
+        "note": "Confirm current open hours; gates close in the evening"
+      },
+      "access": "Walk-up during open hours",
+      "contacts": [],
+      "photo_policy": {
+        "status": "to_verify",
+        "value": "Privately maintained public park; confirm any rules on professional shoots",
+        "source": null
+      },
+      "frames": [
+        "Soft, green, private frame with the waterfall behind",
+        "Moving-water detail"
+      ],
+      "best_light": "Midday to afternoon; shaded and even",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Geocode; confirm address and hours"
+      },
+      "images": [],
+      "in_plan": true
+    },
+    {
+      "id": "prefontaine-place",
+      "name": "Prefontaine Place Fountain",
+      "category": "street",
+      "era_style": "1926 fountain plaza, Smith Tower rising directly behind",
+      "address": "3rd Ave & Yesler Way, Seattle, WA 98104",
+      "cross_streets": "3rd Ave & Yesler Way",
+      "latitude": 47.601895,
+      "longitude": -122.330826,
+      "walk_from_anchor": "across the street",
+      "hours": {
+        "status": "verified",
+        "value": "Public, always accessible",
+        "note": null
+      },
+      "access": "Walk-up",
+      "contacts": [],
+      "photo_policy": {
+        "status": "verified",
+        "value": "Public space",
+        "source": null
+      },
+      "frames": [
+        "Establishing shot of the tower: fountain steps in the foreground, Smith Tower behind",
+        "Wide vertical to hold the full facade"
+      ],
+      "best_light": "Late afternoon; the west facade lights up",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Geocode; confirm the fountain is running"
+      },
+      "images": [],
+      "in_plan": true
+    },
+    {
+      "id": "arctic-club",
+      "name": "Arctic Club Hotel",
+      "category": "interior",
+      "era_style": "1916 Beaux-Arts club, now a hotel",
+      "address": "700 3rd Ave, Seattle, WA 98104",
+      "cross_streets": "3rd Ave & Cherry St",
+      "latitude": 47.6037287,
+      "longitude": -122.3318145,
+      "walk_from_anchor": "2 blocks",
+      "hours": {
+        "status": "to_verify",
+        "value": "Hotel lobby open 24 hours; Dome Room by arrangement",
+        "note": "Confirm Dome Room availability against booked events"
+      },
+      "access": "Coordinate through hotel events; booking a room for the day earns a green room for wardrobe changes",
+      "contacts": [
+        {
+          "label": "Hotel events",
+          "phone": null,
+          "status": "to_verify",
+          "source": null
+        }
+      ],
+      "photo_policy": {
+        "status": "to_verify",
+        "value": "Confirm with hotel events; the Dome Room is a rentable event space",
+        "source": null
+      },
+      "frames": [
+        "Northern Lights Dome Room: centered and symmetrical beneath the stained-glass dome",
+        "Grand staircase and mahogany paneling",
+        "Polar Bar: low-light candid",
+        "Exterior: walrus-head terra cotta cornice as a detail frame"
+      ],
+      "best_light": "Interior; midday is fine",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": null
+      },
+      "images": [],
+      "in_plan": true
+    },
+    {
+      "id": "smith-tower",
+      "name": "Smith Tower",
+      "category": "interior",
+      "role": "anchor",
+      "era_style": "1914 Beaux-Arts skyscraper",
+      "address": "506 2nd Ave, Seattle, WA 98104",
+      "cross_streets": "2nd Ave & Yesler Way",
+      "latitude": 47.601907,
+      "longitude": -122.331762,
+      "walk_from_anchor": "base camp",
+      "hours": {
+        "status": "reported",
+        "value": "Observatory: Mon-Tue 12-7 PM; Wed-Thu, Sun 12-10 PM; Fri-Sat 12-11 PM",
+        "note": "Confirm on smithtower.com; hours shift seasonally"
+      },
+      "access": "Coordinate an engagement session through the events team; expect a booked window and a staff escort rather than general admission",
+      "contacts": [
+        {
+          "label": "Events",
+          "phone": "206.624.0795",
+          "status": "reported",
+          "source": "smithtower.com FAQ"
+        }
+      ],
+      "photo_policy": {
+        "status": "reported",
+        "value": "Personal photos welcome throughout the visitor experience; engagement photo sessions coordinated in advance with the events team",
+        "source": "https://www.smithtower.com/faq/"
+      },
+      "frames": [
+        "Lobby: portrait framed by the brass Otis elevator cage doors, Mexican onyx and marble surround",
+        "Chinese Room: the couple in the Wishing Chair beneath the carved ceiling",
+        "Observatory Bar: candid at a window table, cocktails, soft skyline behind",
+        "Open-air deck: west parapet at golden hour, ferries on Elliott Bay, copper-and-terra-cotta crown overhead"
+      ],
+      "best_light": "Golden hour into blue hour on the west face - the reason the whole evening is timed to sunset",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Confirm session process, escort, any fee, and lobby access outside observatory hours"
+      },
+      "images": [],
+      "in_plan": true
+    },
+    {
+      "id": "sky-view-observatory",
+      "name": "Sky View Observatory, Columbia Center",
+      "category": "observatory",
+      "era_style": "Modern; 73rd floor, floor-to-ceiling glass",
+      "address": "700 4th Ave, Seattle, WA 98104",
+      "cross_streets": "4th Ave & Columbia St",
+      "latitude": 47.6043639,
+      "longitude": -122.3310111,
+      "walk_from_anchor": "3 blocks uphill",
+      "hours": {
+        "status": "reported",
+        "value": "Daily 11 AM-10 PM",
+        "note": "Confirm on the observatory site"
+      },
+      "access": "Ticketed; confirm professional-photo policy before bringing a photographer",
+      "contacts": [
+        {
+          "label": "Guest services",
+          "phone": null,
+          "status": "to_verify",
+          "source": null
+        }
+      ],
+      "photo_policy": {
+        "status": "to_verify",
+        "value": "Personal photography common; professional sessions may need approval",
+        "source": null
+      },
+      "frames": [
+        "Silhouettes against the glass at blue hour",
+        "Counterpoint frame: looking down on Smith Tower's lit crown"
+      ],
+      "best_light": "Blue hour into night",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Alternate to the Observatory Bar for the final stop"
+      },
+      "images": [],
+      "in_plan": true,
+      "role": "alternate finale"
+    },
+    {
+      "id": "overlook-walk",
+      "name": "Waterfront Overlook Walk",
+      "category": "street",
+      "role": "sunset fallback",
+      "era_style": "New waterfront park above Pier 62",
+      "address": "Overlook Walk, Alaskan Way at Union St, Seattle, WA",
+      "cross_streets": "Alaskan Way & Union St",
+      "latitude": 47.6072,
+      "longitude": -122.3414,
+      "walk_from_anchor": "about 10 min west; off-brief but on-light",
+      "hours": {
+        "status": "to_verify",
+        "value": "Public park",
+        "note": "Confirm hours"
+      },
+      "access": "Walk-up. Use it only if the Smith Tower booking falls through: same golden hour, open sky over the bay instead of the deck.",
+      "contacts": [],
+      "photo_policy": {
+        "status": "to_verify",
+        "value": "Public park; confirm rules for professional shoots",
+        "source": null
+      },
+      "frames": [
+        "One open-sky frame: ferry crossing and last light on the bay"
+      ],
+      "best_light": "Sunset",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Optional; only if the sequence has slack"
+      },
+      "images": [],
+      "coordinate_note": "Coordinates approximate: the overlook lands near the foot of Union St above Pier 62.",
+      "in_plan": true
+    },
+    {
+      "id": "seattle-tower",
+      "name": "Seattle Tower",
+      "category": "interior",
+      "era_style": "1929 art deco tower (originally Northern Life Tower)",
+      "address": "1218 3rd Ave, Seattle, WA 98101",
+      "cross_streets": "3rd Ave & University St",
+      "latitude": 47.6078659,
+      "longitude": -122.3353954,
+      "walk_from_anchor": "about 0.6 mi, 12 min uphill; the one leg outside the district",
+      "hours": {
+        "status": "to_verify",
+        "value": "Office lobby, weekday business hours; closed weekends",
+        "note": "Confirm lobby hours and whether photography is permitted"
+      },
+      "access": "Private office lobby; weekday hours; handheld gear only",
+      "contacts": [
+        {
+          "label": "Building management",
+          "phone": null,
+          "status": "to_verify",
+          "source": null
+        }
+      ],
+      "photo_policy": {
+        "status": "to_verify",
+        "value": "Ask building management; assume no tripods or light stands",
+        "source": null
+      },
+      "frames": [
+        "Wide of the gold-relief lobby ceiling with the couple small at the base",
+        "Bronze elevator doors and dark marble for a tight portrait"
+      ],
+      "best_light": "Interior; weekday midday",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Weekday-only constraint drives the shoot calendar"
+      },
+      "images": [],
+      "in_plan": false,
+      "held_because": "Weekday office lobby that closes at 5 PM, a 12-minute walk out of the district. Not reachable on a 3:30-4:00 start; another day."
+    },
+    {
+      "id": "exchange-building",
+      "name": "Exchange Building",
+      "category": "interior",
+      "era_style": "1930 art deco office block",
+      "address": "821 2nd Ave, Seattle, WA 98104",
+      "cross_streets": "2nd Ave & Marion St",
+      "latitude": 47.6040265,
+      "longitude": -122.3349559,
+      "walk_from_anchor": "3 blocks",
+      "hours": {
+        "status": "reported",
+        "value": "Mon-Sat 9 AM-5 PM; closed Sunday",
+        "note": "Confirm with building"
+      },
+      "access": "Public lobby during business hours; quick and quiet",
+      "contacts": [
+        {
+          "label": "Building management",
+          "phone": null,
+          "status": "to_verify",
+          "source": null
+        }
+      ],
+      "photo_policy": {
+        "status": "to_verify",
+        "value": "Assume handheld only; ask security on arrival",
+        "source": null
+      },
+      "frames": [
+        "Lobby symmetry: terrazzo underfoot, ornamental plaster overhead",
+        "Deco metalwork as texture and insert frames"
+      ],
+      "best_light": "Interior; weekday midday",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": null
+      },
+      "images": [],
+      "in_plan": false,
+      "held_because": "Public lobby keeps roughly 9-5 weekday hours. Only workable as a 3:30-sharp opener on a weekday; held unless the start firms up early."
+    },
+    {
+      "id": "king-street-station",
+      "name": "King Street Station",
+      "category": "interior",
+      "era_style": "1906 railroad station, waiting room restored 2013",
+      "address": "303 S Jackson St, Seattle, WA 98104",
+      "cross_streets": "S Jackson St & 3rd Ave S",
+      "latitude": 47.5983889,
+      "longitude": -122.3299086,
+      "walk_from_anchor": "4 blocks south",
+      "hours": {
+        "status": "to_verify",
+        "value": "Amtrak waiting room hours; open early morning through late evening",
+        "note": "Confirm current station hours"
+      },
+      "access": "Public and free; the no-permission gilded set; go early before platform crowds",
+      "contacts": [],
+      "photo_policy": {
+        "status": "to_verify",
+        "value": "Casual photography generally permitted in the public waiting room; confirm rules for professional sessions",
+        "source": null
+      },
+      "frames": [
+        "Long axis of the waiting room: white coffered plaster, medallions, bronze chandeliers",
+        "Mosaic and terrazzo floor as foreground",
+        "Exterior: the clock tower (modeled on Venice's campanile) from S Jackson St"
+      ],
+      "best_light": "Late morning; soft interior daylight",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": null
+      },
+      "images": [],
+      "in_plan": false,
+      "held_because": "A 3:30-4:00 start lands the waiting room on the evening commute. It is a morning frame; come back for it another day."
+    },
+    {
+      "id": "union-station",
+      "name": "Union Station",
+      "category": "interior",
+      "era_style": "1911 Beaux-Arts great hall",
+      "address": "401 S Jackson St, Seattle, WA 98104",
+      "cross_streets": "S Jackson St & 4th Ave S",
+      "latitude": 47.598667,
+      "longitude": -122.328538,
+      "walk_from_anchor": "5 blocks; across from King Street Station",
+      "hours": {
+        "status": "to_verify",
+        "value": "Sound Transit headquarters; office hours",
+        "note": "Great Hall access is by event rental; confirm walk-in visibility"
+      },
+      "access": "Not walk-in; the Great Hall is rentable through Sound Transit; ask ahead",
+      "contacts": [
+        {
+          "label": "Sound Transit events / facilities",
+          "phone": null,
+          "status": "to_verify",
+          "source": null
+        }
+      ],
+      "photo_policy": {
+        "status": "to_verify",
+        "value": "Confirm with Sound Transit",
+        "source": null
+      },
+      "frames": [
+        "The Great Hall: barrel-vaulted ceiling, half-moon clerestory windows, raking light"
+      ],
+      "best_light": "Interior; midday",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Optional; drop if access is not straightforward"
+      },
+      "images": [],
+      "in_plan": false,
+      "held_because": "The Great Hall is rentable event space, not walk-in. Optional even in the all-day version; not this time."
+    },
+    {
+      "id": "jackson-street-rails",
+      "name": "Jackson Street streetcar rails",
+      "category": "street",
+      "era_style": "Streetcar tracks as leading lines to the clock tower",
+      "address": "S Jackson St, looking east toward King Street Station",
+      "cross_streets": "S Jackson St & 1st Ave S",
+      "latitude": 47.599219,
+      "longitude": -122.334246,
+      "walk_from_anchor": "3 blocks",
+      "hours": {
+        "status": "verified",
+        "value": "Public street",
+        "note": "Mind traffic and the active streetcar line"
+      },
+      "access": "Walk-up; shoot from the sidewalk or crosswalk",
+      "contacts": [],
+      "photo_policy": {
+        "status": "verified",
+        "value": "Public street",
+        "source": null
+      },
+      "frames": [
+        "Rails as leading lines toward the King Street clock tower",
+        "Low, wide, couple centered on the tracks from a safe crosswalk position"
+      ],
+      "best_light": "Late morning to pair with the King Street stop",
+      "verification": {
+        "status": "to_verify",
+        "sources": [],
+        "checked_on": null,
+        "notes": "Geocode a safe vantage; note streetcar schedule"
+      },
+      "images": [],
+      "coordinate_note": "Vantage: the crosswalk at 1st Ave S & S Jackson St, looking east toward the clock tower.",
+      "in_plan": false,
+      "held_because": "Pairs with the King Street stop, so held with it. Off the loop; a quick insert only if you end at Sky View and walk south."
+    }
+  ],
+  "sequence": [
+    {
+      "numeral": "I",
+      "when": "3:30-4:00 · arrive",
+      "title": "The pergola and Pioneer Place",
+      "location_ids": [
+        "pioneer-square-pergola",
+        "glass-prisms"
+      ],
+      "note": "Meet at the iron pergola: totem, Romanesque arches, the neighborhood's establishing frame. The prism sidewalks of 1st Ave S run south from here."
+    },
+    {
+      "numeral": "II",
+      "when": "~4:20",
+      "title": "Occidental Square and Nord Alley",
+      "location_ids": [
+        "occidental-square",
+        "nord-alley"
+      ],
+      "note": "Brick and London plane trees, then the alley canyon east of the square. Loose and walking; long afternoon shadows."
+    },
+    {
+      "numeral": "III",
+      "when": "~5:00",
+      "title": "Waterfall Garden Park",
+      "location_ids": [
+        "waterfall-garden-park"
+      ],
+      "note": "The soft green frame. Gated, with an early-evening close: this stop sets the front half of the clock."
+    },
+    {
+      "numeral": "IV",
+      "when": "~5:40",
+      "title": "Prefontaine Place",
+      "location_ids": [
+        "prefontaine-place"
+      ],
+      "note": "Cross to the fountain steps and turn around: Smith Tower rising directly behind. The establishing shot of the tower itself, west face already warming."
+    },
+    {
+      "numeral": "V",
+      "when": "~6:00",
+      "title": "The Arctic Club",
+      "location_ids": [
+        "arctic-club"
+      ],
+      "note": "Two blocks north. The dome room, the walrus cornice on the way in, a low-light candid at the Polar Bar. Wardrobe change here if a room is booked."
+    },
+    {
+      "numeral": "VI",
+      "when": "golden hour into blue hour",
+      "title": "Smith Tower, then the bar",
+      "location_ids": [
+        "smith-tower",
+        "sky-view-observatory"
+      ],
+      "note": "Lobby, Chinese Room, then the west parapet as the sun drops over Elliott Bay. Stay for a drink at the Observatory Bar as the city lights come up - or walk three blocks uphill to Sky View to shoot down onto the tower's crown."
+    }
+  ],
+  "map": {
+    "stops": [
+      {
+        "numeral": "I",
+        "location": "pioneer-square-pergola",
+        "label": "Pergola",
+        "dx": -14,
+        "dy": -12,
+        "anchor": "end"
+      },
+      {
+        "numeral": "II",
+        "location": "occidental-square",
+        "label": "Occidental Sq",
+        "dx": -14,
+        "dy": 4,
+        "anchor": "end"
+      },
+      {
+        "numeral": "III",
+        "location": "waterfall-garden-park",
+        "label": "Waterfall Garden",
+        "dx": 14,
+        "dy": 22,
+        "anchor": "start"
+      },
+      {
+        "numeral": "IV",
+        "location": "prefontaine-place",
+        "label": "Prefontaine Pl",
+        "dx": 14,
+        "dy": -8,
+        "anchor": "start"
+      },
+      {
+        "numeral": "V",
+        "location": "arctic-club",
+        "label": "Arctic Club",
+        "dx": 14,
+        "dy": -8,
+        "anchor": "start"
+      },
+      {
+        "numeral": "VI",
+        "location": "smith-tower",
+        "label": "Smith Tower",
+        "dx": -12,
+        "dy": 26,
+        "anchor": "end"
+      }
+    ],
+    "alternates": [
+      {
+        "location": "sky-view-observatory",
+        "label": "Sky View (alt finale)",
+        "dx": 12,
+        "dy": 4,
+        "anchor": "start"
+      }
+    ],
+    "reference": [
+      {
+        "location": "glass-prisms",
+        "label": "prisms"
+      },
+      {
+        "location": "nord-alley",
+        "label": "Nord Alley"
+      },
+      {
+        "location": "king-street-station",
+        "label": "King St Sta."
+      }
+    ],
+    "route": [
+      [
+        47.601824,
+        -122.333944
+      ],
+      [
+        47.601737,
+        -122.334126
+      ],
+      [
+        47.600892,
+        -122.334237
+      ],
+      [
+        47.60089,
+        -122.332866
+      ],
+      [
+        47.600477,
+        -122.333147
+      ],
+      [
+        47.600049,
+        -122.33288
+      ],
+      [
+        47.600046,
+        -122.3316
+      ],
+      [
+        47.600209,
+        -122.331973
+      ],
+      [
+        47.600885,
+        -122.331602
+      ],
+      [
+        47.601729,
+        -122.331977
+      ],
+      [
+        47.601895,
+        -122.330826
+      ],
+      [
+        47.603729,
+        -122.331815
+      ],
+      [
+        47.601907,
+        -122.331762
+      ]
+    ]
+  }
+}
